@@ -4,10 +4,10 @@ root = pathlib.Path(__file__).resolve().parent.parent
 rows = list(csv.DictReader(open(root / 'content/words.csv', encoding='utf-8')))
 errs = []
 moji = {e['hexcode'] for e in json.load(open(sys.argv[1]))} if len(sys.argv) > 1 else None
-if len(rows) != 100: errs.append(f'rows={len(rows)} (want 100)')
+if len(rows) != 200: errs.append(f'rows={len(rows)} (want 200)')
 per = collections.Counter(r['context'] for r in rows)
 for c in ['en', 'fr', 'ru', 'ko', 'zh']:
-    if per[c] != 20: errs.append(f'{c}: {per[c]} rows (want 20)')
+    if per[c] != 40: errs.append(f'{c}: {per[c]} rows (want 40)')
 dups = [w for w, n in collections.Counter(r['word'].lower() for r in rows).items() if n > 1]
 if dups: errs.append(f'duplicate words: {dups}')
 for r in rows:

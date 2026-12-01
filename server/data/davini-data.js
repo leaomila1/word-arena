@@ -3,6 +3,7 @@ export const puzzles = [
 {
 "id": "en-01",
 "context": "en",
+"category": "etiquette",
 "answer": "queue",
 "clue_text": "wait in line",
 "emoji": [
@@ -11,12 +12,12 @@ export const puzzles = [
 "1F68F"
 ],
 "culture_note_en": "People in the UK are known for queuing patiently, and pushing in is seen as very rude.",
-"culture_note_th": "คนอังกฤษขึ้นชื่อเรื่องการต่อแถวอย่างอดทน การแซงคิวถือว่าเสียมารยาทมาก",
-"category": "etiquette"
+"culture_note_th": "คนอังกฤษขึ้นชื่อเรื่องการต่อแถวอย่างอดทน การแซงคิวถือว่าเสียมารยาทมาก"
 },
 {
 "id": "en-02",
 "context": "en",
+"category": "food",
 "answer": "biscuit",
 "clue_text": "dunk in tea",
 "emoji": [
@@ -25,12 +26,12 @@ export const puzzles = [
 "1F1EC-1F1E7"
 ],
 "culture_note_en": "In British English a biscuit is what Americans call a cookie, and many people dip biscuits in their tea.",
-"culture_note_th": "ในภาษาอังกฤษแบบบริติช biscuit คือสิ่งที่คนอเมริกันเรียกว่า cookie และหลายคนชอบจุ่มบิสกิตในชา",
-"category": "food"
+"culture_note_th": "ในภาษาอังกฤษแบบบริติช biscuit คือสิ่งที่คนอเมริกันเรียกว่า cookie และหลายคนชอบจุ่มบิสกิตในชา"
 },
 {
 "id": "en-03",
 "context": "en",
+"category": "food",
 "answer": "scone",
 "clue_text": "cream tea bun",
 "emoji": [
@@ -39,12 +40,12 @@ export const puzzles = [
 "1FAD6"
 ],
 "culture_note_en": "Scones are often eaten with clotted cream and jam as part of a \"cream tea\".",
-"culture_note_th": "สโคนมักกินคู่กับครีมข้นและแยมในชุดน้ำชาที่เรียกว่า cream tea",
-"category": "food"
+"culture_note_th": "สโคนมักกินคู่กับครีมข้นและแยมในชุดน้ำชาที่เรียกว่า cream tea"
 },
 {
 "id": "en-04",
 "context": "en",
+"category": "food",
 "answer": "pudding",
 "clue_text": "sweet last course",
 "emoji": [
@@ -53,12 +54,12 @@ export const puzzles = [
 "1F37D"
 ],
 "culture_note_en": "In British English \"pudding\" can mean any dessert, not only a soft sweet food.",
-"culture_note_th": "ในภาษาอังกฤษแบบบริติช pudding หมายถึงของหวานหลังอาหารได้ทุกชนิด ไม่ได้หมายถึงพุดดิ้งเนื้อนุ่มเท่านั้น",
-"category": "food"
+"culture_note_th": "ในภาษาอังกฤษแบบบริติช pudding หมายถึงของหวานหลังอาหารได้ทุกชนิด ไม่ได้หมายถึงพุดดิ้งเนื้อนุ่มเท่านั้น"
 },
 {
 "id": "en-05",
 "context": "en",
+"category": "festival",
 "answer": "pancake",
 "clue_text": "flat round cake",
 "emoji": [
@@ -67,12 +68,12 @@ export const puzzles = [
 "1F373"
 ],
 "culture_note_en": "On Pancake Day (Shrove Tuesday) people in the UK eat pancakes, and some towns hold pancake races.",
-"culture_note_th": "ในวัน Pancake Day (Shrove Tuesday) คนอังกฤษกินแพนเค้ก และบางเมืองจัดการวิ่งแข่งถือกระทะแพนเค้ก",
-"category": "festival"
+"culture_note_th": "ในวัน Pancake Day (Shrove Tuesday) คนอังกฤษกินแพนเค้ก และบางเมืองจัดการวิ่งแข่งถือกระทะแพนเค้ก"
 },
 {
 "id": "en-06",
 "context": "en",
+"category": "festival",
 "answer": "bonfire",
 "clue_text": "big outdoor fire",
 "emoji": [
@@ -81,12 +82,12 @@ export const puzzles = [
 "1F319"
 ],
 "culture_note_en": "On 5 November, Bonfire Night, people light bonfires and fireworks to remember the failed Gunpowder Plot of 1605.",
-"culture_note_th": "วันที่ 5 พฤศจิกายน หรือ Bonfire Night คนอังกฤษจุดกองไฟและพลุ เพื่อรำลึกถึงแผนวางระเบิดรัฐสภาที่ล้มเหลวในปี 1605",
-"category": "festival"
+"culture_note_th": "วันที่ 5 พฤศจิกายน หรือ Bonfire Night คนอังกฤษจุดกองไฟและพลุ เพื่อรำลึกถึงแผนวางระเบิดรัฐสภาที่ล้มเหลวในปี 1605"
 },
 {
 "id": "en-07",
 "context": "en",
+"category": "place",
 "answer": "castle",
 "clue_text": "old royal fortress",
 "emoji": [
@@ -95,12 +96,12 @@ export const puzzles = [
 "1F6E1"
 ],
 "culture_note_en": "Britain has hundreds of historic castles, and Windsor Castle is one of the official homes of the monarch.",
-"culture_note_th": "สหราชอาณาจักรมีปราสาทเก่าแก่หลายร้อยแห่ง ปราสาทวินด์เซอร์เป็นหนึ่งในที่ประทับอย่างเป็นทางการของพระมหากษัตริย์",
-"category": "place"
+"culture_note_th": "สหราชอาณาจักรมีปราสาทเก่าแก่หลายร้อยแห่ง ปราสาทวินด์เซอร์เป็นหนึ่งในที่ประทับอย่างเป็นทางการของพระมหากษัตริย์"
 },
 {
 "id": "en-08",
 "context": "en",
+"category": "sport",
 "answer": "cricket",
 "clue_text": "bat and ball",
 "emoji": [
@@ -109,12 +110,12 @@ export const puzzles = [
 "2600"
 ],
 "culture_note_en": "Cricket developed in England and is hugely popular in India, Australia and Pakistan; a match can last up to five days.",
-"culture_note_th": "คริกเก็ตเกิดขึ้นในอังกฤษ และเป็นที่นิยมมากในอินเดีย ออสเตรเลีย และปากีสถาน การแข่งขันหนึ่งนัดอาจยาวถึงห้าวัน",
-"category": "sport"
+"culture_note_th": "คริกเก็ตเกิดขึ้นในอังกฤษ และเป็นที่นิยมมากในอินเดีย ออสเตรเลีย และปากีสถาน การแข่งขันหนึ่งนัดอาจยาวถึงห้าวัน"
 },
 {
 "id": "en-09",
 "context": "en",
+"category": "sport",
 "answer": "football",
 "clue_text": "eleven player game",
 "emoji": [
@@ -123,12 +124,12 @@ export const puzzles = [
 "1F3DF"
 ],
 "culture_note_en": "The modern rules of football were written in England in 1863 when the Football Association was founded.",
-"culture_note_th": "กติกาฟุตบอลสมัยใหม่เขียนขึ้นในอังกฤษเมื่อปี 1863 พร้อมกับการก่อตั้งสมาคมฟุตบอล (The FA)",
-"category": "sport"
+"culture_note_th": "กติกาฟุตบอลสมัยใหม่เขียนขึ้นในอังกฤษเมื่อปี 1863 พร้อมกับการก่อตั้งสมาคมฟุตบอล (The FA)"
 },
 {
 "id": "en-10",
 "context": "en",
+"category": "daily life",
 "answer": "umbrella",
 "clue_text": "rain cover",
 "emoji": [
@@ -137,12 +138,12 @@ export const puzzles = [
 "1F6B6"
 ],
 "culture_note_en": "Rain is common in the UK, so many people carry an umbrella even on sunny mornings.",
-"culture_note_th": "ฝนตกบ่อยในสหราชอาณาจักร หลายคนจึงพกร่มติดตัวแม้ตอนเช้าแดดดี",
-"category": "daily life"
+"culture_note_th": "ฝนตกบ่อยในสหราชอาณาจักร หลายคนจึงพกร่มติดตัวแม้ตอนเช้าแดดดี"
 },
 {
 "id": "en-11",
 "context": "en",
+"category": "etiquette",
 "answer": "sorry",
 "clue_text": "polite apology",
 "emoji": [
@@ -151,12 +152,12 @@ export const puzzles = [
 "1F610"
 ],
 "culture_note_en": "British people often say \"sorry\" even when something is not their fault; it is a polite habit.",
-"culture_note_th": "คนอังกฤษมักพูด sorry แม้เรื่องนั้นจะไม่ใช่ความผิดของตัวเอง เป็นนิสัยแสดงความสุภาพ",
-"category": "etiquette"
+"culture_note_th": "คนอังกฤษมักพูด sorry แม้เรื่องนั้นจะไม่ใช่ความผิดของตัวเอง เป็นนิสัยแสดงความสุภาพ"
 },
 {
 "id": "en-12",
 "context": "en",
+"category": "greetings",
 "answer": "cheers",
 "clue_text": "informal thank you",
 "emoji": [
@@ -165,12 +166,12 @@ export const puzzles = [
 "1F44B"
 ],
 "culture_note_en": "In British English \"cheers\" can mean \"thank you\" or \"goodbye\", not only a toast.",
-"culture_note_th": "ในภาษาอังกฤษแบบบริติช cheers ใช้แทน \"ขอบคุณ\" หรือ \"ลาก่อน\" ได้ ไม่ได้ใช้เฉพาะตอนชนแก้ว",
-"category": "greetings"
+"culture_note_th": "ในภาษาอังกฤษแบบบริติช cheers ใช้แทน \"ขอบคุณ\" หรือ \"ลาก่อน\" ได้ ไม่ได้ใช้เฉพาะตอนชนแก้ว"
 },
 {
 "id": "en-13",
 "context": "en",
+"category": "greetings",
 "answer": "mate",
 "clue_text": "informal friend",
 "emoji": [
@@ -179,12 +180,12 @@ export const puzzles = [
 "1F642"
 ],
 "culture_note_en": "\"Mate\" is an informal British and Australian word for a friend, often used when talking to someone.",
-"culture_note_th": "mate เป็นคำไม่เป็นทางการแบบอังกฤษและออสเตรเลีย แปลว่าเพื่อน มักใช้เรียกคู่สนทนา",
-"category": "greetings"
+"culture_note_th": "mate เป็นคำไม่เป็นทางการแบบอังกฤษและออสเตรเลีย แปลว่าเพื่อน มักใช้เรียกคู่สนทนา"
 },
 {
 "id": "en-14",
 "context": "en",
+"category": "daily life",
 "answer": "bus",
 "clue_text": "red double decker",
 "emoji": [
@@ -193,12 +194,12 @@ export const puzzles = [
 "1F3D9"
 ],
 "culture_note_en": "London's red double-decker buses are a famous symbol of the city.",
-"culture_note_th": "รถเมล์สองชั้นสีแดงเป็นสัญลักษณ์ที่มีชื่อเสียงของกรุงลอนดอน",
-"category": "daily life"
+"culture_note_th": "รถเมล์สองชั้นสีแดงเป็นสัญลักษณ์ที่มีชื่อเสียงของกรุงลอนดอน"
 },
 {
 "id": "en-15",
 "context": "en",
+"category": "daily life",
 "answer": "garden",
 "clue_text": "flowers behind house",
 "emoji": [
@@ -207,12 +208,12 @@ export const puzzles = [
 "1F9D1-200D-1F33E"
 ],
 "culture_note_en": "Gardening is a popular hobby in the UK, and many houses have a garden at the back.",
-"culture_note_th": "การทำสวนเป็นงานอดิเรกยอดนิยมในสหราชอาณาจักร บ้านหลายหลังมีสวนอยู่ด้านหลัง",
-"category": "daily life"
+"culture_note_th": "การทำสวนเป็นงานอดิเรกยอดนิยมในสหราชอาณาจักร บ้านหลายหลังมีสวนอยู่ด้านหลัง"
 },
 {
 "id": "en-16",
 "context": "en",
+"category": "arts",
 "answer": "theatre",
 "clue_text": "play watching place",
 "emoji": [
@@ -221,12 +222,12 @@ export const puzzles = [
 "1F39F"
 ],
 "culture_note_en": "Shakespeare's plays are still performed in London, including at the rebuilt Globe Theatre.",
-"culture_note_th": "บทละครของเชกสเปียร์ยังจัดแสดงอยู่ในลอนดอน รวมถึงที่โรงละครโกลบซึ่งสร้างขึ้นใหม่",
-"category": "arts"
+"culture_note_th": "บทละครของเชกสเปียร์ยังจัดแสดงอยู่ในลอนดอน รวมถึงที่โรงละครโกลบซึ่งสร้างขึ้นใหม่"
 },
 {
 "id": "en-17",
 "context": "en",
+"category": "arts",
 "answer": "musical",
 "clue_text": "singing stage show",
 "emoji": [
@@ -235,12 +236,12 @@ export const puzzles = [
 "1F3AD"
 ],
 "culture_note_en": "London's West End is famous for musicals, and some shows have run for decades.",
-"culture_note_th": "ย่านเวสต์เอนด์ของลอนดอนมีชื่อเสียงด้านละครเพลง บางเรื่องเปิดแสดงต่อเนื่องหลายสิบปี",
-"category": "arts"
+"culture_note_th": "ย่านเวสต์เอนด์ของลอนดอนมีชื่อเสียงด้านละครเพลง บางเรื่องเปิดแสดงต่อเนื่องหลายสิบปี"
 },
 {
 "id": "en-18",
 "context": "en",
+"category": "food",
 "answer": "breakfast",
 "clue_text": "morning meal",
 "emoji": [
@@ -249,12 +250,12 @@ export const puzzles = [
 "1F35E"
 ],
 "culture_note_en": "A \"full English breakfast\" may include eggs, bacon, sausages, beans, tomatoes and toast.",
-"culture_note_th": "อาหารเช้าแบบ full English อาจมีไข่ เบคอน ไส้กรอก ถั่วอบ มะเขือเทศ และขนมปังปิ้ง",
-"category": "food"
+"culture_note_th": "อาหารเช้าแบบ full English อาจมีไข่ เบคอน ไส้กรอก ถั่วอบ มะเขือเทศ และขนมปังปิ้ง"
 },
 {
 "id": "en-19",
 "context": "en",
+"category": "food",
 "answer": "chips",
 "clue_text": "fried potato strips",
 "emoji": [
@@ -263,12 +264,12 @@ export const puzzles = [
 "1F9C2"
 ],
 "culture_note_en": "In the UK chips are thick fried potatoes, often eaten with fish; thin crispy ones are called crisps.",
-"culture_note_th": "ในสหราชอาณาจักร chips คือมันฝรั่งทอดชิ้นหนา มักกินกับปลาทอด ส่วนมันฝรั่งแผ่นบางกรอบเรียกว่า crisps",
-"category": "food"
+"culture_note_th": "ในสหราชอาณาจักร chips คือมันฝรั่งทอดชิ้นหนา มักกินกับปลาทอด ส่วนมันฝรั่งแผ่นบางกรอบเรียกว่า crisps"
 },
 {
 "id": "en-20",
 "context": "en",
+"category": "daily life",
 "answer": "weather",
 "clue_text": "rain or shine",
 "emoji": [
@@ -277,12 +278,12 @@ export const puzzles = [
 "1F5E3"
 ],
 "culture_note_en": "Talking about the weather is a common way for British people to start small talk.",
-"culture_note_th": "การคุยเรื่องอากาศเป็นวิธีเริ่มบทสนทนาทั่วไปที่คนอังกฤษใช้กันบ่อย",
-"category": "daily life"
+"culture_note_th": "การคุยเรื่องอากาศเป็นวิธีเริ่มบทสนทนาทั่วไปที่คนอังกฤษใช้กันบ่อย"
 },
 {
 "id": "fr-01",
 "context": "fr",
+"category": "food",
 "answer": "baguette",
 "clue_text": "long bread loaf",
 "emoji": [
@@ -291,12 +292,12 @@ export const puzzles = [
 "1F468-200D-1F373"
 ],
 "culture_note_en": "In 2022 UNESCO added the craft and culture of the French baguette to its list of intangible cultural heritage.",
-"culture_note_th": "ปี 2022 ยูเนสโกขึ้นทะเบียนงานฝีมือและวัฒนธรรมขนมปังบาแก็ตของฝรั่งเศสเป็นมรดกวัฒนธรรมที่จับต้องไม่ได้",
-"category": "food"
+"culture_note_th": "ปี 2022 ยูเนสโกขึ้นทะเบียนงานฝีมือและวัฒนธรรมขนมปังบาแก็ตของฝรั่งเศสเป็นมรดกวัฒนธรรมที่จับต้องไม่ได้"
 },
 {
 "id": "fr-02",
 "context": "fr",
+"category": "food",
 "answer": "croissant",
 "clue_text": "buttery breakfast pastry",
 "emoji": [
@@ -305,12 +306,12 @@ export const puzzles = [
 "1F305"
 ],
 "culture_note_en": "Croissants are a popular breakfast pastry in France, often eaten with coffee.",
-"culture_note_th": "ครัวซองต์เป็นขนมอบยอดนิยมสำหรับมื้อเช้าในฝรั่งเศส มักกินคู่กับกาแฟ",
-"category": "food"
+"culture_note_th": "ครัวซองต์เป็นขนมอบยอดนิยมสำหรับมื้อเช้าในฝรั่งเศส มักกินคู่กับกาแฟ"
 },
 {
 "id": "fr-03",
 "context": "fr",
+"category": "food",
 "answer": "cheese",
 "clue_text": "made from milk",
 "emoji": [
@@ -319,12 +320,12 @@ export const puzzles = [
 "1F37D"
 ],
 "culture_note_en": "France produces hundreds of kinds of cheese, and cheese is often served after the main course, before dessert.",
-"culture_note_th": "ฝรั่งเศสผลิตชีสหลายร้อยชนิด และมักเสิร์ฟชีสหลังอาหารจานหลัก ก่อนของหวาน",
-"category": "food"
+"culture_note_th": "ฝรั่งเศสผลิตชีสหลายร้อยชนิด และมักเสิร์ฟชีสหลังอาหารจานหลัก ก่อนของหวาน"
 },
 {
 "id": "fr-04",
 "context": "fr",
+"category": "festival",
 "answer": "crepe",
 "clue_text": "very thin pancake",
 "emoji": [
@@ -333,12 +334,12 @@ export const puzzles = [
 "1F56F"
 ],
 "culture_note_en": "Crêpes come from Brittany, and many French families make them on La Chandeleur, 2 February.",
-"culture_note_th": "เครปมีต้นกำเนิดจากแคว้นเบรอตาญ ครอบครัวชาวฝรั่งเศสจำนวนมากทำเครปกินในวัน La Chandeleur วันที่ 2 กุมภาพันธ์",
-"category": "festival"
+"culture_note_th": "เครปมีต้นกำเนิดจากแคว้นเบรอตาญ ครอบครัวชาวฝรั่งเศสจำนวนมากทำเครปกินในวัน La Chandeleur วันที่ 2 กุมภาพันธ์"
 },
 {
 "id": "fr-05",
 "context": "fr",
+"category": "daily life",
 "answer": "cafe",
 "clue_text": "coffee shop",
 "emoji": [
@@ -347,12 +348,12 @@ export const puzzles = [
 "1F465"
 ],
 "culture_note_en": "Sitting on a café terrace, drinking coffee and watching people go by is part of French daily life.",
-"culture_note_th": "การนั่งที่ระเบียงคาเฟ่ ดื่มกาแฟ และมองผู้คนเดินผ่าน เป็นส่วนหนึ่งของชีวิตประจำวันของคนฝรั่งเศส",
-"category": "daily life"
+"culture_note_th": "การนั่งที่ระเบียงคาเฟ่ ดื่มกาแฟ และมองผู้คนเดินผ่าน เป็นส่วนหนึ่งของชีวิตประจำวันของคนฝรั่งเศส"
 },
 {
 "id": "fr-06",
 "context": "fr",
+"category": "food",
 "answer": "macaron",
 "clue_text": "colourful almond cookie",
 "emoji": [
@@ -361,12 +362,12 @@ export const puzzles = [
 "1F370"
 ],
 "culture_note_en": "A macaron is a small, colourful almond biscuit with a filling; it is different from a coconut macaroon.",
-"culture_note_th": "มาการงเป็นขนมอัลมอนด์ชิ้นเล็กหลากสีมีไส้ตรงกลาง คนละอย่างกับมาการูนมะพร้าว",
-"category": "food"
+"culture_note_th": "มาการงเป็นขนมอัลมอนด์ชิ้นเล็กหลากสีมีไส้ตรงกลาง คนละอย่างกับมาการูนมะพร้าว"
 },
 {
 "id": "fr-07",
 "context": "fr",
+"category": "daily life",
 "answer": "bistro",
 "clue_text": "small casual restaurant",
 "emoji": [
@@ -375,12 +376,12 @@ export const puzzles = [
 "1F3EA"
 ],
 "culture_note_en": "A bistro is a small, relaxed restaurant that serves simple, home-style French food.",
-"culture_note_th": "บิสโทรคือร้านอาหารขนาดเล็กบรรยากาศสบาย ๆ เสิร์ฟอาหารฝรั่งเศสแบบเรียบง่ายเหมือนทำที่บ้าน",
-"category": "daily life"
+"culture_note_th": "บิสโทรคือร้านอาหารขนาดเล็กบรรยากาศสบาย ๆ เสิร์ฟอาหารฝรั่งเศสแบบเรียบง่ายเหมือนทำที่บ้าน"
 },
 {
 "id": "fr-08",
 "context": "fr",
+"category": "place",
 "answer": "museum",
 "clue_text": "art collection building",
 "emoji": [
@@ -389,12 +390,12 @@ export const puzzles = [
 "1F9D1-200D-1F3A8"
 ],
 "culture_note_en": "The Louvre in Paris is one of the most visited art museums in the world and is home to the Mona Lisa.",
-"culture_note_th": "พิพิธภัณฑ์ลูฟวร์ในปารีสเป็นพิพิธภัณฑ์ศิลปะที่มีผู้เข้าชมมากที่สุดแห่งหนึ่งของโลก และเป็นที่จัดแสดงภาพโมนาลิซา",
-"category": "place"
+"culture_note_th": "พิพิธภัณฑ์ลูฟวร์ในปารีสเป็นพิพิธภัณฑ์ศิลปะที่มีผู้เข้าชมมากที่สุดแห่งหนึ่งของโลก และเป็นที่จัดแสดงภาพโมนาลิซา"
 },
 {
 "id": "fr-09",
 "context": "fr",
+"category": "place",
 "answer": "tower",
 "clue_text": "tall iron structure",
 "emoji": [
@@ -403,12 +404,12 @@ export const puzzles = [
 "1F4F8"
 ],
 "culture_note_en": "The Eiffel Tower was built for the 1889 World's Fair in Paris.",
-"culture_note_th": "หอไอเฟลสร้างขึ้นสำหรับงานมหกรรมโลกที่ปารีสในปี 1889",
-"category": "place"
+"culture_note_th": "หอไอเฟลสร้างขึ้นสำหรับงานมหกรรมโลกที่ปารีสในปี 1889"
 },
 {
 "id": "fr-10",
 "context": "fr",
+"category": "arts",
 "answer": "ballet",
 "clue_text": "dance on toes",
 "emoji": [
@@ -417,12 +418,12 @@ export const puzzles = [
 "1F3B6"
 ],
 "culture_note_en": "Many ballet words, such as \"plié\" and \"pirouette\", are French because ballet developed at the French royal court.",
-"culture_note_th": "คำศัพท์บัลเลต์หลายคำ เช่น plié และ pirouette เป็นภาษาฝรั่งเศส เพราะบัลเลต์พัฒนาขึ้นในราชสำนักฝรั่งเศส",
-"category": "arts"
+"culture_note_th": "คำศัพท์บัลเลต์หลายคำ เช่น plié และ pirouette เป็นภาษาฝรั่งเศส เพราะบัลเลต์พัฒนาขึ้นในราชสำนักฝรั่งเศส"
 },
 {
 "id": "fr-11",
 "context": "fr",
+"category": "arts",
 "answer": "fashion",
 "clue_text": "clothes and style",
 "emoji": [
@@ -431,12 +432,12 @@ export const puzzles = [
 "1F45C"
 ],
 "culture_note_en": "Paris Fashion Week is one of the most important fashion events in the world.",
-"culture_note_th": "ปารีสแฟชั่นวีกเป็นหนึ่งในงานแฟชั่นที่สำคัญที่สุดของโลก",
-"category": "arts"
+"culture_note_th": "ปารีสแฟชั่นวีกเป็นหนึ่งในงานแฟชั่นที่สำคัญที่สุดของโลก"
 },
 {
 "id": "fr-12",
 "context": "fr",
+"category": "arts",
 "answer": "perfume",
 "clue_text": "nice smelling liquid",
 "emoji": [
@@ -445,12 +446,12 @@ export const puzzles = [
 "1F443"
 ],
 "culture_note_en": "The town of Grasse in southern France is famous as a centre of perfume making.",
-"culture_note_th": "เมืองกราสทางใต้ของฝรั่งเศสมีชื่อเสียงในฐานะศูนย์กลางการผลิตน้ำหอม",
-"category": "arts"
+"culture_note_th": "เมืองกราสทางใต้ของฝรั่งเศสมีชื่อเสียงในฐานะศูนย์กลางการผลิตน้ำหอม"
 },
 {
 "id": "fr-13",
 "context": "fr",
+"category": "arts",
 "answer": "painting",
 "clue_text": "art on canvas",
 "emoji": [
@@ -459,12 +460,12 @@ export const puzzles = [
 "1F305"
 ],
 "culture_note_en": "Impressionism, a style of painting with light colours and visible brushstrokes, began in France in the 1870s with artists such as Monet.",
-"culture_note_th": "อิมเพรสชันนิสม์ ศิลปะภาพวาดที่ใช้สีสว่างและเห็นรอยพู่กันชัด เริ่มขึ้นในฝรั่งเศสช่วงทศวรรษ 1870 โดยศิลปินอย่างโมเนต์",
-"category": "arts"
+"culture_note_th": "อิมเพรสชันนิสม์ ศิลปะภาพวาดที่ใช้สีสว่างและเห็นรอยพู่กันชัด เริ่มขึ้นในฝรั่งเศสช่วงทศวรรษ 1870 โดยศิลปินอย่างโมเนต์"
 },
 {
 "id": "fr-14",
 "context": "fr",
+"category": "greetings",
 "answer": "kiss",
 "clue_text": "cheek greeting",
 "emoji": [
@@ -473,12 +474,12 @@ export const puzzles = [
 "1F642"
 ],
 "culture_note_en": "Friends in France often greet each other with \"la bise\", light kisses on the cheeks; the number of kisses differs by region.",
-"culture_note_th": "เพื่อนชาวฝรั่งเศสมักทักทายกันด้วย la bise คือการแตะแก้มเบา ๆ จำนวนครั้งต่างกันไปตามภูมิภาค",
-"category": "greetings"
+"culture_note_th": "เพื่อนชาวฝรั่งเศสมักทักทายกันด้วย la bise คือการแตะแก้มเบา ๆ จำนวนครั้งต่างกันไปตามภูมิภาค"
 },
 {
 "id": "fr-15",
 "context": "fr",
+"category": "daily life",
 "answer": "lunch",
 "clue_text": "midday meal",
 "emoji": [
@@ -487,12 +488,12 @@ export const puzzles = [
 "1F957"
 ],
 "culture_note_en": "Many French people sit down for a proper lunch, and it can last an hour or more.",
-"culture_note_th": "คนฝรั่งเศสจำนวนมากนั่งกินมื้อกลางวันอย่างจริงจัง และอาจใช้เวลาหนึ่งชั่วโมงหรือมากกว่า",
-"category": "daily life"
+"culture_note_th": "คนฝรั่งเศสจำนวนมากนั่งกินมื้อกลางวันอย่างจริงจัง และอาจใช้เวลาหนึ่งชั่วโมงหรือมากกว่า"
 },
 {
 "id": "fr-16",
 "context": "fr",
+"category": "daily life",
 "answer": "chef",
 "clue_text": "head cook",
 "emoji": [
@@ -501,12 +502,12 @@ export const puzzles = [
 "1F372"
 ],
 "culture_note_en": "The word \"chef\" comes from the French \"chef de cuisine\", meaning \"head of the kitchen\".",
-"culture_note_th": "คำว่า chef มาจากภาษาฝรั่งเศส chef de cuisine แปลว่าหัวหน้าห้องครัว",
-"category": "daily life"
+"culture_note_th": "คำว่า chef มาจากภาษาฝรั่งเศส chef de cuisine แปลว่าหัวหน้าห้องครัว"
 },
 {
 "id": "fr-17",
 "context": "fr",
+"category": "sport",
 "answer": "cycling",
 "clue_text": "bike racing",
 "emoji": [
@@ -515,12 +516,12 @@ export const puzzles = [
 "26F0"
 ],
 "culture_note_en": "The Tour de France, a three-week cycling race, has been held almost every year since 1903.",
-"culture_note_th": "ตูร์เดอฟร็องส์ การแข่งจักรยานทางไกลสามสัปดาห์ จัดขึ้นเกือบทุกปีตั้งแต่ปี 1903",
-"category": "sport"
+"culture_note_th": "ตูร์เดอฟร็องส์ การแข่งจักรยานทางไกลสามสัปดาห์ จัดขึ้นเกือบทุกปีตั้งแต่ปี 1903"
 },
 {
 "id": "fr-18",
 "context": "fr",
+"category": "festival",
 "answer": "parade",
 "clue_text": "street march show",
 "emoji": [
@@ -529,12 +530,12 @@ export const puzzles = [
 "1F386"
 ],
 "culture_note_en": "On 14 July, France's national day, a large military parade takes place on the Champs-Élysées in Paris.",
-"culture_note_th": "วันที่ 14 กรกฎาคม วันชาติฝรั่งเศส มีขบวนพาเหรดทหารขนาดใหญ่บนถนนช็องเซลีเซในปารีส",
-"category": "festival"
+"culture_note_th": "วันที่ 14 กรกฎาคม วันชาติฝรั่งเศส มีขบวนพาเหรดทหารขนาดใหญ่บนถนนช็องเซลีเซในปารีส"
 },
 {
 "id": "fr-19",
 "context": "fr",
+"category": "place",
 "answer": "lavender",
 "clue_text": "purple fragrant flower",
 "emoji": [
@@ -543,12 +544,12 @@ export const puzzles = [
 "2600"
 ],
 "culture_note_en": "In summer, purple lavender fields bloom across Provence in southern France.",
-"culture_note_th": "ช่วงฤดูร้อน ทุ่งลาเวนเดอร์สีม่วงจะบานทั่วแคว้นโพรว็องซ์ทางใต้ของฝรั่งเศส",
-"category": "place"
+"culture_note_th": "ช่วงฤดูร้อน ทุ่งลาเวนเดอร์สีม่วงจะบานทั่วแคว้นโพรว็องซ์ทางใต้ของฝรั่งเศส"
 },
 {
 "id": "fr-20",
 "context": "fr",
+"category": "arts",
 "answer": "beret",
 "clue_text": "flat round hat",
 "emoji": [
@@ -557,12 +558,12 @@ export const puzzles = [
 "1F468"
 ],
 "culture_note_en": "The beret is a soft, round, flat hat that has long been linked with French and Basque culture.",
-"culture_note_th": "เบเร่ต์คือหมวกทรงกลมแบนเนื้อนุ่ม ที่ผูกพันกับวัฒนธรรมฝรั่งเศสและบาสก์มายาวนาน",
-"category": "arts"
+"culture_note_th": "เบเร่ต์คือหมวกทรงกลมแบนเนื้อนุ่ม ที่ผูกพันกับวัฒนธรรมฝรั่งเศสและบาสก์มายาวนาน"
 },
 {
 "id": "ru-01",
 "context": "ru",
+"category": "arts",
 "answer": "doll",
 "clue_text": "nesting wooden toy",
 "emoji": [
@@ -571,12 +572,12 @@ export const puzzles = [
 "1F9F8"
 ],
 "culture_note_en": "The matryoshka is a set of wooden dolls that fit inside one another; it first appeared in Russia in the 1890s.",
-"culture_note_th": "มาตรีออชกาคือชุดตุ๊กตาไม้ที่ซ้อนกันได้หลายชั้น ปรากฏครั้งแรกในรัสเซียช่วงทศวรรษ 1890",
-"category": "arts"
+"culture_note_th": "มาตรีออชกาคือชุดตุ๊กตาไม้ที่ซ้อนกันได้หลายชั้น ปรากฏครั้งแรกในรัสเซียช่วงทศวรรษ 1890"
 },
 {
 "id": "ru-02",
 "context": "ru",
+"category": "food",
 "answer": "pie",
 "clue_text": "small filled bun",
 "emoji": [
@@ -585,12 +586,12 @@ export const puzzles = [
 "1F96C"
 ],
 "culture_note_en": "Pirozhki are small baked or fried pies filled with potato, cabbage or meat, popular across Russia.",
-"culture_note_th": "ปิโรชกีคือพายชิ้นเล็กแบบอบหรือทอด ไส้มันฝรั่ง กะหล่ำปลี หรือเนื้อ เป็นที่นิยมทั่วรัสเซีย",
-"category": "food"
+"culture_note_th": "ปิโรชกีคือพายชิ้นเล็กแบบอบหรือทอด ไส้มันฝรั่ง กะหล่ำปลี หรือเนื้อ เป็นที่นิยมทั่วรัสเซีย"
 },
 {
 "id": "ru-03",
 "context": "ru",
+"category": "food",
 "answer": "porridge",
 "clue_text": "warm grain breakfast",
 "emoji": [
@@ -599,12 +600,12 @@ export const puzzles = [
 "1F33E"
 ],
 "culture_note_en": "Kasha, a porridge often made from buckwheat, is a traditional everyday food in Russia.",
-"culture_note_th": "คาชา ข้าวต้มธัญพืชที่มักทำจากบักวีต เป็นอาหารประจำวันแบบดั้งเดิมของรัสเซีย",
-"category": "food"
+"culture_note_th": "คาชา ข้าวต้มธัญพืชที่มักทำจากบักวีต เป็นอาหารประจำวันแบบดั้งเดิมของรัสเซีย"
 },
 {
 "id": "ru-04",
 "context": "ru",
+"category": "daily life",
 "answer": "samovar",
 "clue_text": "metal tea urn",
 "emoji": [
@@ -613,12 +614,12 @@ export const puzzles = [
 "1F525"
 ],
 "culture_note_en": "A samovar is a large metal container used to heat water for tea and is a symbol of Russian tea culture.",
-"culture_note_th": "ซาโมวาร์คือภาชนะโลหะขนาดใหญ่สำหรับต้มน้ำชง เป็นสัญลักษณ์ของวัฒนธรรมการดื่มชาของรัสเซีย",
-"category": "daily life"
+"culture_note_th": "ซาโมวาร์คือภาชนะโลหะขนาดใหญ่สำหรับต้มน้ำชง เป็นสัญลักษณ์ของวัฒนธรรมการดื่มชาของรัสเซีย"
 },
 {
 "id": "ru-05",
 "context": "ru",
+"category": "arts",
 "answer": "circus",
 "clue_text": "acrobats and clowns",
 "emoji": [
@@ -627,12 +628,12 @@ export const puzzles = [
 "1F921"
 ],
 "culture_note_en": "Circus has a long tradition in Russia, and Russian circus schools are known for training skilled acrobats.",
-"culture_note_th": "ละครสัตว์และกายกรรมมีประเพณียาวนานในรัสเซีย โรงเรียนละครสัตว์ของรัสเซียมีชื่อเสียงด้านการฝึกนักกายกรรม",
-"category": "arts"
+"culture_note_th": "ละครสัตว์และกายกรรมมีประเพณียาวนานในรัสเซีย โรงเรียนละครสัตว์ของรัสเซียมีชื่อเสียงด้านการฝึกนักกายกรรม"
 },
 {
 "id": "ru-06",
 "context": "ru",
+"category": "daily life",
 "answer": "snow",
 "clue_text": "frozen white flakes",
 "emoji": [
@@ -641,12 +642,12 @@ export const puzzles = [
 "1F328"
 ],
 "culture_note_en": "In many parts of Russia, snow covers the ground for several months each year.",
-"culture_note_th": "หลายพื้นที่ของรัสเซียมีหิมะปกคลุมพื้นดินนานหลายเดือนในแต่ละปี",
-"category": "daily life"
+"culture_note_th": "หลายพื้นที่ของรัสเซียมีหิมะปกคลุมพื้นดินนานหลายเดือนในแต่ละปี"
 },
 {
 "id": "ru-07",
 "context": "ru",
+"category": "daily life",
 "answer": "winter",
 "clue_text": "coldest season",
 "emoji": [
@@ -655,12 +656,12 @@ export const puzzles = [
 "1F9E4"
 ],
 "culture_note_en": "Russia is the largest country in the world, and winters in Siberia can be extremely cold.",
-"culture_note_th": "รัสเซียเป็นประเทศที่ใหญ่ที่สุดในโลก และฤดูหนาวในไซบีเรียอาจหนาวจัดมาก",
-"category": "daily life"
+"culture_note_th": "รัสเซียเป็นประเทศที่ใหญ่ที่สุดในโลก และฤดูหนาวในไซบีเรียอาจหนาวจัดมาก"
 },
 {
 "id": "ru-08",
 "context": "ru",
+"category": "sport",
 "answer": "chess",
 "clue_text": "board strategy game",
 "emoji": [
@@ -669,12 +670,12 @@ export const puzzles = [
 "1F9E0"
 ],
 "culture_note_en": "Chess is very popular in Russia, and the country has produced many world chess champions.",
-"culture_note_th": "หมากรุกเป็นที่นิยมมากในรัสเซีย และประเทศนี้มีแชมป์หมากรุกโลกหลายคน",
-"category": "sport"
+"culture_note_th": "หมากรุกเป็นที่นิยมมากในรัสเซีย และประเทศนี้มีแชมป์หมากรุกโลกหลายคน"
 },
 {
 "id": "ru-09",
 "context": "ru",
+"category": "place",
 "answer": "metro",
 "clue_text": "underground railway",
 "emoji": [
@@ -683,12 +684,12 @@ export const puzzles = [
 "1F4A1"
 ],
 "culture_note_en": "The Moscow Metro opened in 1935, and many of its stations are decorated like palaces.",
-"culture_note_th": "รถไฟใต้ดินมอสโกเปิดใช้ในปี 1935 หลายสถานีตกแต่งงดงามราวกับพระราชวัง",
-"category": "place"
+"culture_note_th": "รถไฟใต้ดินมอสโกเปิดใช้ในปี 1935 หลายสถานีตกแต่งงดงามราวกับพระราชวัง"
 },
 {
 "id": "ru-10",
 "context": "ru",
+"category": "arts",
 "answer": "cosmonaut",
 "clue_text": "space traveller",
 "emoji": [
@@ -697,12 +698,12 @@ export const puzzles = [
 "1F30D"
 ],
 "culture_note_en": "Yuri Gagarin, a Soviet cosmonaut, became the first human in space in 1961.",
-"culture_note_th": "ยูรี กาการิน นักบินอวกาศโซเวียต เป็นมนุษย์คนแรกที่เดินทางสู่อวกาศเมื่อปี 1961",
-"category": "arts"
+"culture_note_th": "ยูรี กาการิน นักบินอวกาศโซเวียต เป็นมนุษย์คนแรกที่เดินทางสู่อวกาศเมื่อปี 1961"
 },
 {
 "id": "ru-11",
 "context": "ru",
+"category": "arts",
 "answer": "novel",
 "clue_text": "long story book",
 "emoji": [
@@ -711,12 +712,12 @@ export const puzzles = [
 "1F56F"
 ],
 "culture_note_en": "Russian writers such as Leo Tolstoy and Fyodor Dostoevsky wrote some of the world's most famous novels.",
-"culture_note_th": "นักเขียนรัสเซียอย่างลีโอ ตอลสตอย และฟิโอดอร์ ดอสโตเยฟสกี เขียนนวนิยายที่มีชื่อเสียงที่สุดของโลกหลายเรื่อง",
-"category": "arts"
+"culture_note_th": "นักเขียนรัสเซียอย่างลีโอ ตอลสตอย และฟิโอดอร์ ดอสโตเยฟสกี เขียนนวนิยายที่มีชื่อเสียงที่สุดของโลกหลายเรื่อง"
 },
 {
 "id": "ru-12",
 "context": "ru",
+"category": "arts",
 "answer": "balalaika",
 "clue_text": "triangle string instrument",
 "emoji": [
@@ -725,12 +726,12 @@ export const puzzles = [
 "1F3B6"
 ],
 "culture_note_en": "The balalaika is a Russian string instrument with a triangle-shaped body and usually three strings.",
-"culture_note_th": "บาลาไลกาคือเครื่องดนตรีประเภทสายของรัสเซีย ตัวเครื่องเป็นรูปสามเหลี่ยม ปกติมีสามสาย",
-"category": "arts"
+"culture_note_th": "บาลาไลกาคือเครื่องดนตรีประเภทสายของรัสเซีย ตัวเครื่องเป็นรูปสามเหลี่ยม ปกติมีสามสาย"
 },
 {
 "id": "ru-13",
 "context": "ru",
+"category": "daily life",
 "answer": "bathhouse",
 "clue_text": "hot steam room",
 "emoji": [
@@ -739,12 +740,12 @@ export const puzzles = [
 "1F33F"
 ],
 "culture_note_en": "The banya is a traditional Russian steam bathhouse; people sometimes tap their skin with bundles of birch leaves.",
-"culture_note_th": "บันยาคือโรงอบไอน้ำแบบดั้งเดิมของรัสเซีย บางครั้งผู้คนใช้กำใบเบิร์ชตีเบา ๆ ตามผิวกาย",
-"category": "daily life"
+"culture_note_th": "บันยาคือโรงอบไอน้ำแบบดั้งเดิมของรัสเซีย บางครั้งผู้คนใช้กำใบเบิร์ชตีเบา ๆ ตามผิวกาย"
 },
 {
 "id": "ru-14",
 "context": "ru",
+"category": "place",
 "answer": "forest",
 "clue_text": "many tall trees",
 "emoji": [
@@ -753,12 +754,12 @@ export const puzzles = [
 "1F98C"
 ],
 "culture_note_en": "Russia has a larger area of forest than any other country in the world.",
-"culture_note_th": "รัสเซียมีพื้นที่ป่าไม้มากกว่าประเทศอื่นใดในโลก",
-"category": "place"
+"culture_note_th": "รัสเซียมีพื้นที่ป่าไม้มากกว่าประเทศอื่นใดในโลก"
 },
 {
 "id": "ru-15",
 "context": "ru",
+"category": "etiquette",
 "answer": "bread",
 "clue_text": "welcome gift loaf",
 "emoji": [
@@ -767,12 +768,12 @@ export const puzzles = [
 "1F917"
 ],
 "culture_note_en": "Guests may be welcomed with a round loaf of bread and salt, a traditional sign of hospitality.",
-"culture_note_th": "แขกอาจได้รับการต้อนรับด้วยขนมปังก้อนกลมกับเกลือ ซึ่งเป็นสัญลักษณ์ดั้งเดิมของการต้อนรับ",
-"category": "etiquette"
+"culture_note_th": "แขกอาจได้รับการต้อนรับด้วยขนมปังก้อนกลมกับเกลือ ซึ่งเป็นสัญลักษณ์ดั้งเดิมของการต้อนรับ"
 },
 {
 "id": "ru-16",
 "context": "ru",
+"category": "etiquette",
 "answer": "flower",
 "clue_text": "odd number gift",
 "emoji": [
@@ -781,12 +782,12 @@ export const puzzles = [
 "1F522"
 ],
 "culture_note_en": "In Russia people usually give an odd number of flowers; even numbers are for funerals.",
-"culture_note_th": "ในรัสเซีย ผู้คนมักให้ดอกไม้เป็นจำนวนคี่ เพราะจำนวนคู่ใช้ในงานศพ",
-"category": "etiquette"
+"culture_note_th": "ในรัสเซีย ผู้คนมักให้ดอกไม้เป็นจำนวนคี่ เพราะจำนวนคู่ใช้ในงานศพ"
 },
 {
 "id": "ru-17",
 "context": "ru",
+"category": "daily life",
 "answer": "ushanka",
 "clue_text": "ear flap hat",
 "emoji": [
@@ -795,12 +796,12 @@ export const puzzles = [
 "1F442"
 ],
 "culture_note_en": "The ushanka is a fur hat with ear flaps that can be tied up, or down to keep the ears warm.",
-"culture_note_th": "อูชานกาคือหมวกขนสัตว์ที่มีแผ่นปิดหู ผูกขึ้นหรือปล่อยลงให้หูอุ่นได้",
-"category": "daily life"
+"culture_note_th": "อูชานกาคือหมวกขนสัตว์ที่มีแผ่นปิดหู ผูกขึ้นหรือปล่อยลงให้หูอุ่นได้"
 },
 {
 "id": "ru-18",
 "context": "ru",
+"category": "festival",
 "answer": "blini",
 "clue_text": "thin pancakes",
 "emoji": [
@@ -809,12 +810,12 @@ export const puzzles = [
 "2600"
 ],
 "culture_note_en": "During Maslenitsa, a festival at the end of winter, people eat blini, thin pancakes.",
-"culture_note_th": "ช่วงเทศกาลมาสเลนิตซาซึ่งเป็นการส่งท้ายฤดูหนาว ผู้คนกินบลินี แพนเค้กแผ่นบาง",
-"category": "festival"
+"culture_note_th": "ช่วงเทศกาลมาสเลนิตซาซึ่งเป็นการส่งท้ายฤดูหนาว ผู้คนกินบลินี แพนเค้กแผ่นบาง"
 },
 {
 "id": "ru-19",
 "context": "ru",
+"category": "daily life",
 "answer": "dacha",
 "clue_text": "summer country house",
 "emoji": [
@@ -823,12 +824,12 @@ export const puzzles = [
 "1F333"
 ],
 "culture_note_en": "Many Russian families have a dacha, a country house where they spend summer weekends and grow vegetables.",
-"culture_note_th": "ครอบครัวรัสเซียจำนวนมากมีดาชา บ้านในชนบทสำหรับพักช่วงสุดสัปดาห์หน้าร้อนและปลูกผัก",
-"category": "daily life"
+"culture_note_th": "ครอบครัวรัสเซียจำนวนมากมีดาชา บ้านในชนบทสำหรับพักช่วงสุดสัปดาห์หน้าร้อนและปลูกผัก"
 },
 {
 "id": "ru-20",
 "context": "ru",
+"category": "greetings",
 "answer": "handshake",
 "clue_text": "greeting with hands",
 "emoji": [
@@ -837,12 +838,12 @@ export const puzzles = [
 "1F340"
 ],
 "culture_note_en": "Some Russians believe it is bad luck to shake hands across a doorway.",
-"culture_note_th": "คนรัสเซียบางคนเชื่อว่าการจับมือข้ามธรณีประตูจะนำโชคร้าย",
-"category": "greetings"
+"culture_note_th": "คนรัสเซียบางคนเชื่อว่าการจับมือข้ามธรณีประตูจะนำโชคร้าย"
 },
 {
 "id": "ko-01",
 "context": "ko",
+"category": "food",
 "answer": "kimchi",
 "clue_text": "fermented spicy cabbage",
 "emoji": [
@@ -851,12 +852,12 @@ export const puzzles = [
 "1FAD9"
 ],
 "culture_note_en": "Kimchi is spicy fermented vegetables, usually cabbage; in 2013 UNESCO listed kimjang, making kimchi together, as intangible heritage.",
-"culture_note_th": "กิมจิคือผักหมักรสเผ็ด ส่วนใหญ่ทำจากผักกาดขาว ปี 2013 ยูเนสโกขึ้นทะเบียน \"กิมจัง\" การทำกิมจิร่วมกัน เป็นมรดกวัฒนธรรมที่จับต้องไม่ได้",
-"category": "food"
+"culture_note_th": "กิมจิคือผักหมักรสเผ็ด ส่วนใหญ่ทำจากผักกาดขาว ปี 2013 ยูเนสโกขึ้นทะเบียน \"กิมจัง\" การทำกิมจิร่วมกัน เป็นมรดกวัฒนธรรมที่จับต้องไม่ได้"
 },
 {
 "id": "ko-02",
 "context": "ko",
+"category": "food",
 "answer": "bulgogi",
 "clue_text": "marinated grilled beef",
 "emoji": [
@@ -865,12 +866,12 @@ export const puzzles = [
 "1F962"
 ],
 "culture_note_en": "Bulgogi means \"fire meat\": thin slices of marinated beef grilled over a fire.",
-"culture_note_th": "บุลโกกิ แปลว่า \"เนื้อไฟ\" คือเนื้อหั่นบางหมักซอสแล้วย่างไฟ",
-"category": "food"
+"culture_note_th": "บุลโกกิ แปลว่า \"เนื้อไฟ\" คือเนื้อหั่นบางหมักซอสแล้วย่างไฟ"
 },
 {
 "id": "ko-03",
 "context": "ko",
+"category": "food",
 "answer": "bibimbap",
 "clue_text": "mixed rice bowl",
 "emoji": [
@@ -879,12 +880,12 @@ export const puzzles = [
 "1F955"
 ],
 "culture_note_en": "Bibimbap means \"mixed rice\": rice topped with vegetables, egg and chilli paste, mixed together before eating.",
-"culture_note_th": "บิบิมบับ แปลว่า \"ข้าวคลุก\" คือข้าวโปะผัก ไข่ และซอสพริก คลุกให้เข้ากันก่อนกิน",
-"category": "food"
+"culture_note_th": "บิบิมบับ แปลว่า \"ข้าวคลุก\" คือข้าวโปะผัก ไข่ และซอสพริก คลุกให้เข้ากันก่อนกิน"
 },
 {
 "id": "ko-04",
 "context": "ko",
+"category": "arts",
 "answer": "hanbok",
 "clue_text": "traditional dress",
 "emoji": [
@@ -893,12 +894,12 @@ export const puzzles = [
 "1F338"
 ],
 "culture_note_en": "The hanbok is traditional Korean clothing, often worn on holidays such as Seollal and Chuseok.",
-"culture_note_th": "ฮันบกคือชุดประจำชาติเกาหลี มักสวมในวันหยุดเทศกาลอย่างซอลลัลและชูซอก",
-"category": "arts"
+"culture_note_th": "ฮันบกคือชุดประจำชาติเกาหลี มักสวมในวันหยุดเทศกาลอย่างซอลลัลและชูซอก"
 },
 {
 "id": "ko-05",
 "context": "ko",
+"category": "sport",
 "answer": "taekwondo",
 "clue_text": "kicking martial art",
 "emoji": [
@@ -907,12 +908,12 @@ export const puzzles = [
 "1F3C5"
 ],
 "culture_note_en": "Taekwondo is a Korean martial art known for its kicks; it became an official Olympic sport in 2000.",
-"culture_note_th": "เทควันโดเป็นศิลปะการต่อสู้ของเกาหลีที่โดดเด่นด้านการเตะ กลายเป็นกีฬาโอลิมปิกอย่างเป็นทางการในปี 2000",
-"category": "sport"
+"culture_note_th": "เทควันโดเป็นศิลปะการต่อสู้ของเกาหลีที่โดดเด่นด้านการเตะ กลายเป็นกีฬาโอลิมปิกอย่างเป็นทางการในปี 2000"
 },
 {
 "id": "ko-06",
 "context": "ko",
+"category": "etiquette",
 "answer": "chopsticks",
 "clue_text": "metal eating sticks",
 "emoji": [
@@ -921,12 +922,12 @@ export const puzzles = [
 "2728"
 ],
 "culture_note_en": "Many Koreans use thin, flat metal chopsticks, unlike the wooden ones common in some other countries.",
-"culture_note_th": "คนเกาหลีจำนวนมากใช้ตะเกียบโลหะแบนบาง ต่างจากตะเกียบไม้ที่ใช้กันในบางประเทศ",
-"category": "etiquette"
+"culture_note_th": "คนเกาหลีจำนวนมากใช้ตะเกียบโลหะแบนบาง ต่างจากตะเกียบไม้ที่ใช้กันในบางประเทศ"
 },
 {
 "id": "ko-07",
 "context": "ko",
+"category": "greetings",
 "answer": "bow",
 "clue_text": "bend to greet",
 "emoji": [
@@ -935,12 +936,12 @@ export const puzzles = [
 "1F474"
 ],
 "culture_note_en": "Bowing is a common greeting in Korea, and a deeper bow shows more respect.",
-"culture_note_th": "การโค้งคำนับเป็นการทักทายทั่วไปในเกาหลี ยิ่งโค้งลึกยิ่งแสดงความเคารพมาก",
-"category": "greetings"
+"culture_note_th": "การโค้งคำนับเป็นการทักทายทั่วไปในเกาหลี ยิ่งโค้งลึกยิ่งแสดงความเคารพมาก"
 },
 {
 "id": "ko-08",
 "context": "ko",
+"category": "arts",
 "answer": "drama",
 "clue_text": "TV series story",
 "emoji": [
@@ -949,12 +950,12 @@ export const puzzles = [
 "1F496"
 ],
 "culture_note_en": "Korean TV dramas (K-dramas) are popular around the world and are part of the \"Korean Wave\".",
-"culture_note_th": "ละครโทรทัศน์เกาหลี (K-drama) ได้รับความนิยมทั่วโลก และเป็นส่วนหนึ่งของกระแสเกาหลี (Korean Wave)",
-"category": "arts"
+"culture_note_th": "ละครโทรทัศน์เกาหลี (K-drama) ได้รับความนิยมทั่วโลก และเป็นส่วนหนึ่งของกระแสเกาหลี (Korean Wave)"
 },
 {
 "id": "ko-09",
 "context": "ko",
+"category": "arts",
 "answer": "idol",
 "clue_text": "trained pop star",
 "emoji": [
@@ -963,12 +964,12 @@ export const puzzles = [
 "1F57A"
 ],
 "culture_note_en": "In K-pop, an \"idol\" is a singer or group member who often trains for years with an entertainment company.",
-"culture_note_th": "ในวงการเคป๊อป ไอดอลคือนักร้องหรือสมาชิกวงที่มักฝึกกับค่ายบันเทิงนานหลายปี",
-"category": "arts"
+"culture_note_th": "ในวงการเคป๊อป ไอดอลคือนักร้องหรือสมาชิกวงที่มักฝึกกับค่ายบันเทิงนานหลายปี"
 },
 {
 "id": "ko-10",
 "context": "ko",
+"category": "festival",
 "answer": "harvest",
 "clue_text": "autumn festival time",
 "emoji": [
@@ -977,12 +978,12 @@ export const puzzles = [
 "1F468-200D-1F469-200D-1F467"
 ],
 "culture_note_en": "Chuseok is the Korean harvest festival; families gather, visit ancestral graves and eat songpyeon rice cakes.",
-"culture_note_th": "ชูซอกคือเทศกาลเก็บเกี่ยวของเกาหลี ครอบครัวมารวมตัว ไหว้หลุมศพบรรพบุรุษ และกินขนมซงพยอน",
-"category": "festival"
+"culture_note_th": "ชูซอกคือเทศกาลเก็บเกี่ยวของเกาหลี ครอบครัวมารวมตัว ไหว้หลุมศพบรรพบุรุษ และกินขนมซงพยอน"
 },
 {
 "id": "ko-11",
 "context": "ko",
+"category": "festival",
 "answer": "soup",
 "clue_text": "new year bowl",
 "emoji": [
@@ -991,12 +992,12 @@ export const puzzles = [
 "1F382"
 ],
 "culture_note_en": "On Seollal, the Lunar New Year, Koreans eat tteokguk, a rice cake soup; tradition says you become a year older after eating it.",
-"culture_note_th": "ในวันซอลลัล (ตรุษเกาหลี) คนเกาหลีกินต็อกกุก ซุปแป้งข้าว ตามธรรมเนียมเชื่อว่ากินแล้วจะอายุเพิ่มขึ้นหนึ่งปี",
-"category": "festival"
+"culture_note_th": "ในวันซอลลัล (ตรุษเกาหลี) คนเกาหลีกินต็อกกุก ซุปแป้งข้าว ตามธรรมเนียมเชื่อว่ากินแล้วจะอายุเพิ่มขึ้นหนึ่งปี"
 },
 {
 "id": "ko-12",
 "context": "ko",
+"category": "place",
 "answer": "palace",
 "clue_text": "home of kings",
 "emoji": [
@@ -1005,12 +1006,12 @@ export const puzzles = [
 "1F338"
 ],
 "culture_note_en": "Gyeongbokgung in Seoul is the largest of the palaces built during the Joseon dynasty.",
-"culture_note_th": "พระราชวังเคียงบกในกรุงโซลเป็นพระราชวังที่ใหญ่ที่สุดที่สร้างในสมัยราชวงศ์โชซอน",
-"category": "place"
+"culture_note_th": "พระราชวังเคียงบกในกรุงโซลเป็นพระราชวังที่ใหญ่ที่สุดที่สร้างในสมัยราชวงศ์โชซอน"
 },
 {
 "id": "ko-13",
 "context": "ko",
+"category": "arts",
 "answer": "alphabet",
 "clue_text": "letter writing system",
 "emoji": [
@@ -1019,12 +1020,12 @@ export const puzzles = [
 "1F451"
 ],
 "culture_note_en": "Hangul, the Korean alphabet, was created in the 15th century under King Sejong the Great.",
-"culture_note_th": "ฮันกึล อักษรเกาหลี ถูกสร้างขึ้นในศตวรรษที่ 15 ในรัชสมัยพระเจ้าเซจงมหาราช",
-"category": "arts"
+"culture_note_th": "ฮันกึล อักษรเกาหลี ถูกสร้างขึ้นในศตวรรษที่ 15 ในรัชสมัยพระเจ้าเซจงมหาราช"
 },
 {
 "id": "ko-14",
 "context": "ko",
+"category": "etiquette",
 "answer": "respect",
 "clue_text": "honour older people",
 "emoji": [
@@ -1033,12 +1034,12 @@ export const puzzles = [
 "1F381"
 ],
 "culture_note_en": "In Korea, people give and receive things with two hands to show respect to older people.",
-"culture_note_th": "ในเกาหลี ผู้คนยื่นและรับสิ่งของด้วยสองมือเพื่อแสดงความเคารพต่อผู้ใหญ่",
-"category": "etiquette"
+"culture_note_th": "ในเกาหลี ผู้คนยื่นและรับสิ่งของด้วยสองมือเพื่อแสดงความเคารพต่อผู้ใหญ่"
 },
 {
 "id": "ko-15",
 "context": "ko",
+"category": "daily life",
 "answer": "skincare",
 "clue_text": "face beauty routine",
 "emoji": [
@@ -1047,12 +1048,12 @@ export const puzzles = [
 "2728"
 ],
 "culture_note_en": "Korean skincare routines, with many careful steps, have become popular worldwide.",
-"culture_note_th": "การดูแลผิวแบบเกาหลีที่มีหลายขั้นตอนอย่างพิถีพิถัน ได้รับความนิยมไปทั่วโลก",
-"category": "daily life"
+"culture_note_th": "การดูแลผิวแบบเกาหลีที่มีหลายขั้นตอนอย่างพิถีพิถัน ได้รับความนิยมไปทั่วโลก"
 },
 {
 "id": "ko-16",
 "context": "ko",
+"category": "food",
 "answer": "barbecue",
 "clue_text": "grill meat table",
 "emoji": [
@@ -1061,12 +1062,12 @@ export const puzzles = [
 "1F96C"
 ],
 "culture_note_en": "At Korean barbecue restaurants, people grill meat at the table and often wrap it in lettuce leaves.",
-"culture_note_th": "ที่ร้านบาร์บีคิวเกาหลี ผู้คนย่างเนื้อที่โต๊ะ แล้วมักห่อด้วยใบผักกาด",
-"category": "food"
+"culture_note_th": "ที่ร้านบาร์บีคิวเกาหลี ผู้คนย่างเนื้อที่โต๊ะ แล้วมักห่อด้วยใบผักกาด"
 },
 {
 "id": "ko-17",
 "context": "ko",
+"category": "place",
 "answer": "mountain",
 "clue_text": "hiking high land",
 "emoji": [
@@ -1075,12 +1076,12 @@ export const puzzles = [
 "1F341"
 ],
 "culture_note_en": "About 70% of South Korea is covered by mountains, and hiking is a popular weekend hobby.",
-"culture_note_th": "พื้นที่ราว 70% ของเกาหลีใต้เป็นภูเขา การเดินป่าขึ้นเขาจึงเป็นงานอดิเรกยอดนิยมช่วงสุดสัปดาห์",
-"category": "place"
+"culture_note_th": "พื้นที่ราว 70% ของเกาหลีใต้เป็นภูเขา การเดินป่าขึ้นเขาจึงเป็นงานอดิเรกยอดนิยมช่วงสุดสัปดาห์"
 },
 {
 "id": "ko-18",
 "context": "ko",
+"category": "etiquette",
 "answer": "shoes",
 "clue_text": "take off inside",
 "emoji": [
@@ -1089,12 +1090,12 @@ export const puzzles = [
 "1F6AB"
 ],
 "culture_note_en": "Koreans take off their shoes before entering a home, partly because people traditionally sit and sleep on heated floors.",
-"culture_note_th": "คนเกาหลีถอดรองเท้าก่อนเข้าบ้าน ส่วนหนึ่งเพราะตามธรรมเนียมผู้คนนั่งและนอนบนพื้นที่มีระบบทำความร้อน",
-"category": "etiquette"
+"culture_note_th": "คนเกาหลีถอดรองเท้าก่อนเข้าบ้าน ส่วนหนึ่งเพราะตามธรรมเนียมผู้คนนั่งและนอนบนพื้นที่มีระบบทำความร้อน"
 },
 {
 "id": "ko-19",
 "context": "ko",
+"category": "etiquette",
 "answer": "spoon",
 "clue_text": "rice eating tool",
 "emoji": [
@@ -1103,12 +1104,12 @@ export const puzzles = [
 "1F372"
 ],
 "culture_note_en": "Koreans usually eat rice and soup with a spoon rather than with chopsticks.",
-"culture_note_th": "คนเกาหลีมักกินข้าวและซุปด้วยช้อน ไม่ใช้ตะเกียบ",
-"category": "etiquette"
+"culture_note_th": "คนเกาหลีมักกินข้าวและซุปด้วยช้อน ไม่ใช้ตะเกียบ"
 },
 {
 "id": "ko-20",
 "context": "ko",
+"category": "arts",
 "answer": "mask",
 "clue_text": "dance face cover",
 "emoji": [
@@ -1117,12 +1118,12 @@ export const puzzles = [
 "1F941"
 ],
 "culture_note_en": "Talchum is a traditional Korean mask dance drama that mixes dance, music and humour.",
-"culture_note_th": "ทัลชุมคือการแสดงระบำหน้ากากแบบดั้งเดิมของเกาหลี ผสมการเต้น ดนตรี และอารมณ์ขัน",
-"category": "arts"
+"culture_note_th": "ทัลชุมคือการแสดงระบำหน้ากากแบบดั้งเดิมของเกาหลี ผสมการเต้น ดนตรี และอารมณ์ขัน"
 },
 {
 "id": "zh-01",
 "context": "zh",
+"category": "festival",
 "answer": "dumpling",
 "clue_text": "filled dough parcel",
 "emoji": [
@@ -1131,12 +1132,12 @@ export const puzzles = [
 "1F468-200D-1F469-200D-1F466"
 ],
 "culture_note_en": "Many families in northern China make dumplings (jiaozi) together on the eve of the Lunar New Year.",
-"culture_note_th": "หลายครอบครัวทางภาคเหนือของจีนห่อเกี๊ยว (เจี่ยวจือ) ด้วยกันในคืนก่อนวันตรุษจีน",
-"category": "festival"
+"culture_note_th": "หลายครอบครัวทางภาคเหนือของจีนห่อเกี๊ยว (เจี่ยวจือ) ด้วยกันในคืนก่อนวันตรุษจีน"
 },
 {
 "id": "zh-02",
 "context": "zh",
+"category": "food",
 "answer": "noodle",
 "clue_text": "long birthday food",
 "emoji": [
@@ -1145,12 +1146,12 @@ export const puzzles = [
 "23F3"
 ],
 "culture_note_en": "Long noodles are eaten on birthdays in China as a symbol of a long life.",
-"culture_note_th": "ชาวจีนกินบะหมี่เส้นยาวในวันเกิดเป็นสัญลักษณ์ของการมีอายุยืนยาว",
-"category": "food"
+"culture_note_th": "ชาวจีนกินบะหมี่เส้นยาวในวันเกิดเป็นสัญลักษณ์ของการมีอายุยืนยาว"
 },
 {
 "id": "zh-03",
 "context": "zh",
+"category": "festival",
 "answer": "lantern",
 "clue_text": "paper night light",
 "emoji": [
@@ -1159,12 +1160,12 @@ export const puzzles = [
 "2728"
 ],
 "culture_note_en": "The Lantern Festival, on the 15th day of the Lunar New Year, ends the New Year celebrations.",
-"culture_note_th": "เทศกาลโคมไฟตรงกับวันที่ 15 ของปีใหม่ตามจันทรคติ เป็นวันปิดท้ายการเฉลิมฉลองตรุษจีน",
-"category": "festival"
+"culture_note_th": "เทศกาลโคมไฟตรงกับวันที่ 15 ของปีใหม่ตามจันทรคติ เป็นวันปิดท้ายการเฉลิมฉลองตรุษจีน"
 },
 {
 "id": "zh-04",
 "context": "zh",
+"category": "festival",
 "answer": "dragon",
 "clue_text": "boat race creature",
 "emoji": [
@@ -1173,12 +1174,12 @@ export const puzzles = [
 "1F3C1"
 ],
 "culture_note_en": "The Dragon Boat Festival features races in long boats decorated with dragon heads.",
-"culture_note_th": "เทศกาลไหว้บ๊ะจ่างมีการแข่งเรือยาวที่ตกแต่งหัวเรือเป็นรูปมังกร",
-"category": "festival"
+"culture_note_th": "เทศกาลไหว้บ๊ะจ่างมีการแข่งเรือยาวที่ตกแต่งหัวเรือเป็นรูปมังกร"
 },
 {
 "id": "zh-05",
 "context": "zh",
+"category": "etiquette",
 "answer": "tea",
 "clue_text": "hot leaf drink",
 "emoji": [
@@ -1187,12 +1188,12 @@ export const puzzles = [
 "1FAD6"
 ],
 "culture_note_en": "Tea drinking began in China, and pouring tea for guests is a sign of respect.",
-"culture_note_th": "การดื่มชาเริ่มต้นในจีน และการรินชาให้แขกถือเป็นการแสดงความเคารพ",
-"category": "etiquette"
+"culture_note_th": "การดื่มชาเริ่มต้นในจีน และการรินชาให้แขกถือเป็นการแสดงความเคารพ"
 },
 {
 "id": "zh-06",
 "context": "zh",
+"category": "place",
 "answer": "panda",
 "clue_text": "black white bear",
 "emoji": [
@@ -1201,12 +1202,12 @@ export const puzzles = [
 "26F0"
 ],
 "culture_note_en": "Giant pandas live in the mountains of central China, mainly in Sichuan, and eat mostly bamboo.",
-"culture_note_th": "แพนด้ายักษ์อาศัยในเทือกเขาทางตอนกลางของจีน ส่วนใหญ่อยู่ในมณฑลเสฉวน และกินไผ่เป็นหลัก",
-"category": "place"
+"culture_note_th": "แพนด้ายักษ์อาศัยในเทือกเขาทางตอนกลางของจีน ส่วนใหญ่อยู่ในมณฑลเสฉวน และกินไผ่เป็นหลัก"
 },
 {
 "id": "zh-07",
 "context": "zh",
+"category": "arts",
 "answer": "calligraphy",
 "clue_text": "brush writing art",
 "emoji": [
@@ -1215,12 +1216,12 @@ export const puzzles = [
 "1F4DC"
 ],
 "culture_note_en": "Chinese calligraphy is the art of writing characters beautifully with a brush and ink.",
-"culture_note_th": "การเขียนพู่กันจีนคือศิลปะการเขียนตัวอักษรอย่างงดงามด้วยพู่กันและหมึก",
-"category": "arts"
+"culture_note_th": "การเขียนพู่กันจีนคือศิลปะการเขียนตัวอักษรอย่างงดงามด้วยพู่กันและหมึก"
 },
 {
 "id": "zh-08",
 "context": "zh",
+"category": "festival",
 "answer": "envelope",
 "clue_text": "red money packet",
 "emoji": [
@@ -1229,12 +1230,12 @@ export const puzzles = [
 "1F4B0"
 ],
 "culture_note_en": "At Lunar New Year, adults give children red envelopes (hongbao) with money for good luck.",
-"culture_note_th": "ช่วงตรุษจีน ผู้ใหญ่ให้อั่งเปา ซองแดงใส่เงิน แก่เด็ก ๆ เพื่อความโชคดี",
-"category": "festival"
+"culture_note_th": "ช่วงตรุษจีน ผู้ใหญ่ให้อั่งเปา ซองแดงใส่เงิน แก่เด็ก ๆ เพื่อความโชคดี"
 },
 {
 "id": "zh-09",
 "context": "zh",
+"category": "festival",
 "answer": "zodiac",
 "clue_text": "twelve animal signs",
 "emoji": [
@@ -1243,12 +1244,12 @@ export const puzzles = [
 "1F405"
 ],
 "culture_note_en": "The Chinese zodiac has twelve animals, and each year is linked to one of them.",
-"culture_note_th": "นักษัตรจีนมีสัตว์สิบสองชนิด แต่ละปีผูกกับสัตว์หนึ่งชนิด",
-"category": "festival"
+"culture_note_th": "นักษัตรจีนมีสัตว์สิบสองชนิด แต่ละปีผูกกับสัตว์หนึ่งชนิด"
 },
 {
 "id": "zh-10",
 "context": "zh",
+"category": "arts",
 "answer": "silk",
 "clue_text": "fine shiny fabric",
 "emoji": [
@@ -1257,12 +1258,12 @@ export const puzzles = [
 "1F42A"
 ],
 "culture_note_en": "Silk was first made in ancient China, and the Silk Road trade routes were named after it.",
-"culture_note_th": "ผ้าไหมผลิตขึ้นครั้งแรกในจีนโบราณ และเส้นทางสายไหมก็ได้ชื่อมาจากสินค้านี้",
-"category": "arts"
+"culture_note_th": "ผ้าไหมผลิตขึ้นครั้งแรกในจีนโบราณ และเส้นทางสายไหมก็ได้ชื่อมาจากสินค้านี้"
 },
 {
 "id": "zh-11",
 "context": "zh",
+"category": "place",
 "answer": "wall",
 "clue_text": "long ancient barrier",
 "emoji": [
@@ -1271,12 +1272,12 @@ export const puzzles = [
 "1F6B6"
 ],
 "culture_note_en": "The Great Wall of China was built and rebuilt over many centuries to protect northern borders.",
-"culture_note_th": "กำแพงเมืองจีนถูกสร้างและบูรณะต่อเนื่องหลายศตวรรษเพื่อป้องกันชายแดนทางเหนือ",
-"category": "place"
+"culture_note_th": "กำแพงเมืองจีนถูกสร้างและบูรณะต่อเนื่องหลายศตวรรษเพื่อป้องกันชายแดนทางเหนือ"
 },
 {
 "id": "zh-12",
 "context": "zh",
+"category": "food",
 "answer": "wok",
 "clue_text": "round cooking pan",
 "emoji": [
@@ -1285,12 +1286,12 @@ export const puzzles = [
 "1F962"
 ],
 "culture_note_en": "A wok is a round-bottomed pan used for stir-frying, steaming and deep-frying.",
-"culture_note_th": "กระทะจีนก้นกลมใช้ได้ทั้งผัด นึ่ง และทอด",
-"category": "food"
+"culture_note_th": "กระทะจีนก้นกลมใช้ได้ทั้งผัด นึ่ง และทอด"
 },
 {
 "id": "zh-13",
 "context": "zh",
+"category": "daily life",
 "answer": "kite",
 "clue_text": "flying paper toy",
 "emoji": [
@@ -1299,12 +1300,12 @@ export const puzzles = [
 "1F466"
 ],
 "culture_note_en": "Kites have a long history in China, and the city of Weifang hosts a famous international kite festival.",
-"culture_note_th": "ว่าวมีประวัติยาวนานในจีน และเมืองเหวยฟางจัดเทศกาลว่าวนานาชาติที่มีชื่อเสียง",
-"category": "daily life"
+"culture_note_th": "ว่าวมีประวัติยาวนานในจีน และเมืองเหวยฟางจัดเทศกาลว่าวนานาชาติที่มีชื่อเสียง"
 },
 {
 "id": "zh-14",
 "context": "zh",
+"category": "festival",
 "answer": "mooncake",
 "clue_text": "autumn festival cake",
 "emoji": [
@@ -1313,12 +1314,12 @@ export const puzzles = [
 "1F468-200D-1F469-200D-1F467"
 ],
 "culture_note_en": "Mooncakes are eaten during the Mid-Autumn Festival, when families gather to look at the full moon.",
-"culture_note_th": "ขนมไหว้พระจันทร์กินกันในเทศกาลไหว้พระจันทร์ ซึ่งครอบครัวมารวมตัวกันชมจันทร์เต็มดวง",
-"category": "festival"
+"culture_note_th": "ขนมไหว้พระจันทร์กินกันในเทศกาลไหว้พระจันทร์ ซึ่งครอบครัวมารวมตัวกันชมจันทร์เต็มดวง"
 },
 {
 "id": "zh-15",
 "context": "zh",
+"category": "arts",
 "answer": "bamboo",
 "clue_text": "strong bending plant",
 "emoji": [
@@ -1327,12 +1328,12 @@ export const puzzles = [
 "1F4AA"
 ],
 "culture_note_en": "In Chinese art and poetry, bamboo is a symbol of strength because it bends without breaking.",
-"culture_note_th": "ในศิลปะและบทกวีจีน ไผ่เป็นสัญลักษณ์ของความแข็งแกร่ง เพราะโค้งงอได้โดยไม่หัก",
-"category": "arts"
+"culture_note_th": "ในศิลปะและบทกวีจีน ไผ่เป็นสัญลักษณ์ของความแข็งแกร่ง เพราะโค้งงอได้โดยไม่หัก"
 },
 {
 "id": "zh-16",
 "context": "zh",
+"category": "arts",
 "answer": "porcelain",
 "clue_text": "white ceramic cups",
 "emoji": [
@@ -1341,12 +1342,12 @@ export const puzzles = [
 "1F535"
 ],
 "culture_note_en": "Chinese porcelain was so famous that in English the word \"china\" came to mean porcelain.",
-"culture_note_th": "เครื่องลายครามจีนมีชื่อเสียงมากจนคำว่า china ในภาษาอังกฤษใช้หมายถึงเครื่องกระเบื้องเคลือบ",
-"category": "arts"
+"culture_note_th": "เครื่องลายครามจีนมีชื่อเสียงมากจนคำว่า china ในภาษาอังกฤษใช้หมายถึงเครื่องกระเบื้องเคลือบ"
 },
 {
 "id": "zh-17",
 "context": "zh",
+"category": "arts",
 "answer": "opera",
 "clue_text": "painted face theatre",
 "emoji": [
@@ -1355,12 +1356,12 @@ export const puzzles = [
 "1F941"
 ],
 "culture_note_en": "Peking opera combines singing, acting and acrobatics, and performers often wear painted faces.",
-"culture_note_th": "งิ้วปักกิ่งผสมการร้อง การแสดง และกายกรรม นักแสดงมักแต่งหน้าด้วยสีสันจัดจ้าน",
-"category": "arts"
+"culture_note_th": "งิ้วปักกิ่งผสมการร้อง การแสดง และกายกรรม นักแสดงมักแต่งหน้าด้วยสีสันจัดจ้าน"
 },
 {
 "id": "zh-18",
 "context": "zh",
+"category": "festival",
 "answer": "fireworks",
 "clue_text": "loud sky lights",
 "emoji": [
@@ -1369,12 +1370,12 @@ export const puzzles = [
 "1F432"
 ],
 "culture_note_en": "Fireworks are set off at Lunar New Year; in old stories the noise scares away a monster called Nian.",
-"culture_note_th": "ช่วงตรุษจีนมีการจุดพลุและประทัด ตามตำนานเชื่อว่าเสียงดังช่วยไล่สัตว์ร้ายชื่อเหนียน",
-"category": "festival"
+"culture_note_th": "ช่วงตรุษจีนมีการจุดพลุและประทัด ตามตำนานเชื่อว่าเสียงดังช่วยไล่สัตว์ร้ายชื่อเหนียน"
 },
 {
 "id": "zh-19",
 "context": "zh",
+"category": "daily life",
 "answer": "abacus",
 "clue_text": "counting bead frame",
 "emoji": [
@@ -1383,12 +1384,12 @@ export const puzzles = [
 "1F4B0"
 ],
 "culture_note_en": "The abacus, a frame with sliding beads, has been used for counting in China for centuries.",
-"culture_note_th": "ลูกคิด กรอบไม้ที่มีลูกปัดเลื่อนได้ ถูกใช้นับเลขในจีนมาหลายศตวรรษ",
-"category": "daily life"
+"culture_note_th": "ลูกคิด กรอบไม้ที่มีลูกปัดเลื่อนได้ ถูกใช้นับเลขในจีนมาหลายศตวรรษ"
 },
 {
 "id": "zh-20",
 "context": "zh",
+"category": "arts",
 "answer": "jade",
 "clue_text": "green precious stone",
 "emoji": [
@@ -1397,7 +1398,1406 @@ export const puzzles = [
 "1F4FF"
 ],
 "culture_note_en": "Jade has been highly valued in China for thousands of years as a symbol of purity and good fortune.",
-"culture_note_th": "หยกเป็นที่นิยมยกย่องในจีนมาหลายพันปี ในฐานะสัญลักษณ์ของความบริสุทธิ์และโชคลาภ",
-"category": "arts"
+"culture_note_th": "หยกเป็นที่นิยมยกย่องในจีนมาหลายพันปี ในฐานะสัญลักษณ์ของความบริสุทธิ์และโชคลาภ"
+},
+{
+"id": "en-21",
+"context": "en",
+"category": "place",
+"answer": "pub",
+"clue_text": "local meeting place",
+"emoji": [
+"1F3E0",
+"1F37D",
+"1F1EC-1F1E7"
+],
+"culture_note_en": "A pub is a traditional British meeting place; many serve food, and families often visit during the day.",
+"culture_note_th": "ผับในอังกฤษเป็นสถานที่พบปะแบบดั้งเดิม หลายแห่งขายอาหาร และครอบครัวมักไปนั่งกันในตอนกลางวัน"
+},
+{
+"id": "en-22",
+"context": "en",
+"category": "food",
+"answer": "roast",
+"clue_text": "Sunday family meal",
+"emoji": [
+"1F357",
+"1F954",
+"1F4C5"
+],
+"culture_note_en": "Many British families eat a Sunday roast: roasted meat with potatoes, vegetables and gravy.",
+"culture_note_th": "หลายครอบครัวในอังกฤษกินซันเดย์โรสต์ คือเนื้ออบกับมันฝรั่ง ผัก และน้ำเกรวี่ในวันอาทิตย์"
+},
+{
+"id": "en-23",
+"context": "en",
+"category": "food",
+"answer": "marmalade",
+"clue_text": "orange breakfast spread",
+"emoji": [
+"1F34A",
+"1F35E",
+"1F43B"
+],
+"culture_note_en": "Marmalade is a jam made from oranges. Paddington Bear, a famous British story character, loves marmalade sandwiches.",
+"culture_note_th": "มาร์มาเลดคือแยมที่ทำจากส้ม หมีแพดดิงตัน ตัวละครดังของอังกฤษ ชอบกินแซนด์วิชมาร์มาเลดมาก"
+},
+{
+"id": "en-24",
+"context": "en",
+"category": "food",
+"answer": "sandwich",
+"clue_text": "named after earl",
+"emoji": [
+"1F35E",
+"1F9C0",
+"1F451"
+],
+"culture_note_en": "The sandwich is named after John Montagu, the 4th Earl of Sandwich, who liked to eat meat between two slices of bread.",
+"culture_note_th": "แซนด์วิชตั้งชื่อตามจอห์น มอนตากิว เอิร์ลแห่งแซนด์วิชคนที่ 4 ซึ่งชอบกินเนื้อสอดไส้ในขนมปังสองแผ่น"
+},
+{
+"id": "en-25",
+"context": "en",
+"category": "sport",
+"answer": "rugby",
+"clue_text": "oval ball game",
+"emoji": [
+"1F3EB",
+"1F3C3",
+"1F3C6"
+],
+"culture_note_en": "Rugby is named after Rugby School in England, where the game began in the 1800s.",
+"culture_note_th": "รักบี้ตั้งชื่อตามโรงเรียนรักบี้ในอังกฤษ ซึ่งเป็นที่กำเนิดของกีฬานี้ในช่วงศตวรรษที่ 19"
+},
+{
+"id": "en-26",
+"context": "en",
+"category": "sport",
+"answer": "tennis",
+"clue_text": "Wimbledon racket sport",
+"emoji": [
+"1F353",
+"1F3C6",
+"1F1EC-1F1E7"
+],
+"culture_note_en": "Wimbledon in London is the oldest tennis tournament in the world (since 1877). Fans eat strawberries and cream.",
+"culture_note_th": "วิมเบิลดันในลอนดอนเป็นการแข่งเทนนิสที่เก่าแก่ที่สุดในโลก (เริ่มปี 1877) ผู้ชมนิยมกินสตรอว์เบอร์รีกับครีม"
+},
+{
+"id": "en-27",
+"context": "en",
+"category": "arts",
+"answer": "crown",
+"clue_text": "royal headwear",
+"emoji": [
+"1F48E",
+"1F3F0",
+"1F934"
+],
+"culture_note_en": "The Crown Jewels, including the crowns worn by kings and queens, are kept in the Tower of London.",
+"culture_note_th": "มงกุฎและเครื่องราชกกุธภัณฑ์ของกษัตริย์อังกฤษเก็บรักษาไว้ที่หอคอยแห่งลอนดอน"
+},
+{
+"id": "en-28",
+"context": "en",
+"category": "arts",
+"answer": "detective",
+"clue_text": "solves crimes",
+"emoji": [
+"1F50D",
+"1F463",
+"1F4D6"
+],
+"culture_note_en": "Sherlock Holmes, created by Arthur Conan Doyle, is the most famous British detective. His fictional home is 221B Baker Street, London.",
+"culture_note_th": "เชอร์ล็อก โฮมส์ ผลงานของอาเธอร์ โคนัน ดอยล์ เป็นนักสืบอังกฤษที่โด่งดังที่สุด บ้านในเรื่องอยู่ที่ 221B ถนนเบเกอร์ ลอนดอน"
+},
+{
+"id": "en-29",
+"context": "en",
+"category": "arts",
+"answer": "wizard",
+"clue_text": "uses magic spells",
+"emoji": [
+"1FA84",
+"1F989",
+"1F453"
+],
+"culture_note_en": "Harry Potter, the boy wizard who goes to Hogwarts, was created by the British writer J.K. Rowling.",
+"culture_note_th": "แฮร์รี่ พอตเตอร์ พ่อมดน้อยแห่งฮอกวอตส์ เป็นผลงานของเจ.เค. โรว์ลิ่ง นักเขียนชาวอังกฤษ"
+},
+{
+"id": "en-30",
+"context": "en",
+"category": "festival",
+"answer": "cracker",
+"clue_text": "pull, bang, joke",
+"emoji": [
+"1F389",
+"1F451",
+"1F602"
+],
+"culture_note_en": "At Christmas dinner, two people pull a cracker until it bangs. Inside are a paper hat, a small toy and a joke.",
+"culture_note_th": "ในมื้อคริสต์มาส คนสองคนจะดึงแครกเกอร์จนดังปัง ข้างในมีหมวกกระดาษ ของเล่นชิ้นเล็ก และมุกตลก"
+},
+{
+"id": "en-31",
+"context": "en",
+"category": "festival",
+"answer": "poppy",
+"clue_text": "red remembrance flower",
+"emoji": [
+"1F33A",
+"1F534",
+"1F396"
+],
+"culture_note_en": "In November people wear paper poppies to remember soldiers who died in wars (Remembrance Day, 11 November).",
+"culture_note_th": "ในเดือนพฤศจิกายน คนอังกฤษติดดอกป๊อปปี้กระดาษเพื่อรำลึกถึงทหารที่เสียชีวิตในสงคราม (วันรำลึก 11 พฤศจิกายน)"
+},
+{
+"id": "en-32",
+"context": "en",
+"category": "etiquette",
+"answer": "please",
+"clue_text": "polite magic word",
+"emoji": [
+"1F64F",
+"1F60A",
+"1F4AC"
+],
+"culture_note_en": "British children learn that \"please\" and \"thank you\" are magic words. Forgetting them can sound rude.",
+"culture_note_th": "เด็กอังกฤษถูกสอนว่า please และ thank you เป็นคำวิเศษ ถ้าลืมพูดอาจฟังดูไม่สุภาพ"
+},
+{
+"id": "en-33",
+"context": "en",
+"category": "daily life",
+"answer": "rain",
+"clue_text": "falls from clouds",
+"emoji": [
+"2601",
+"1F4A7",
+"1F9E5"
+],
+"culture_note_en": "The UK is famous for changeable weather, so many people carry an umbrella and talk about the weather to start a chat.",
+"culture_note_th": "อังกฤษขึ้นชื่อเรื่องอากาศเปลี่ยนบ่อย หลายคนจึงพกร่ม และชอบเริ่มบทสนทนาด้วยเรื่องอากาศ"
+},
+{
+"id": "en-34",
+"context": "en",
+"category": "daily life",
+"answer": "stamp",
+"clue_text": "stick on letters",
+"emoji": [
+"2709",
+"1F451",
+"1F4EE"
+],
+"culture_note_en": "The Penny Black (1840) was the first sticky postage stamp. UK stamps show the monarch’s head instead of the country’s name.",
+"culture_note_th": "เพนนีแบล็ก (ปี 1840) เป็นแสตมป์แบบมีกาวดวงแรกของโลก แสตมป์อังกฤษใช้พระเศียรพระมหากษัตริย์แทนชื่อประเทศ"
+},
+{
+"id": "en-35",
+"context": "en",
+"category": "place",
+"answer": "clock",
+"clue_text": "Big Ben tower",
+"emoji": [
+"1F514",
+"1F3DB",
+"1F1EC-1F1E7"
+],
+"culture_note_en": "Big Ben is really the name of the great bell inside the clock tower in London, now called the Elizabeth Tower.",
+"culture_note_th": "บิ๊กเบนจริง ๆ แล้วคือชื่อระฆังใหญ่ในหอนาฬิกาของลอนดอน ส่วนตัวหอปัจจุบันชื่อหอเอลิซาเบธ"
+},
+{
+"id": "en-36",
+"context": "en",
+"category": "place",
+"answer": "bridge",
+"clue_text": "crosses the river",
+"emoji": [
+"2693",
+"1F6A2",
+"1F3F0"
+],
+"culture_note_en": "Tower Bridge in London can open in the middle to let tall ships pass along the River Thames.",
+"culture_note_th": "ทาวเวอร์บริดจ์ในลอนดอนยกตรงกลางขึ้นได้ เพื่อให้เรือสูงแล่นผ่านแม่น้ำเทมส์"
+},
+{
+"id": "en-37",
+"context": "en",
+"category": "food",
+"answer": "jam",
+"clue_text": "sweet fruit spread",
+"emoji": [
+"1F353",
+"1FAD9",
+"1F35E"
+],
+"culture_note_en": "A cream tea is scones with jam and cream. People in Devon and Cornwall argue about whether to put the jam or the cream first.",
+"culture_note_th": "ครีมทีคือสโคนกินกับแยมและครีม คนในเดวอนกับคอร์นวอลล์เถียงกันว่าควรทาแยมหรือครีมก่อน"
+},
+{
+"id": "en-38",
+"context": "en",
+"category": "sport",
+"answer": "golf",
+"clue_text": "small ball, holes",
+"emoji": [
+"1F6A9",
+"1F33F",
+"1F3C6"
+],
+"culture_note_en": "Modern golf began in Scotland. St Andrews is often called \"the home of golf\".",
+"culture_note_th": "กอล์ฟสมัยใหม่เริ่มต้นที่สกอตแลนด์ เมืองเซนต์แอนดรูส์ได้ชื่อว่าเป็นบ้านของกอล์ฟ"
+},
+{
+"id": "en-39",
+"context": "en",
+"category": "daily life",
+"answer": "pound",
+"clue_text": "British money",
+"emoji": [
+"1FA99",
+"1F451",
+"1F4B0"
+],
+"culture_note_en": "The pound sterling is the UK’s money and one of the oldest currencies still in use today.",
+"culture_note_th": "ปอนด์สเตอร์ลิงคือสกุลเงินของสหราชอาณาจักร และเป็นหนึ่งในสกุลเงินที่เก่าแก่ที่สุดที่ยังใช้อยู่"
+},
+{
+"id": "en-40",
+"context": "en",
+"category": "arts",
+"answer": "queen",
+"clue_text": "long-reigning royal",
+"emoji": [
+"1F3F0",
+"1F436",
+"1F1EC-1F1E7"
+],
+"culture_note_en": "Queen Elizabeth II reigned for 70 years (1952–2022), longer than any other British monarch, and loved corgi dogs.",
+"culture_note_th": "สมเด็จพระราชินีนาถเอลิซาเบธที่ 2 ครองราชย์ 70 ปี (1952–2022) นานกว่ากษัตริย์อังกฤษพระองค์ใด และโปรดสุนัขพันธุ์คอร์กี"
+},
+{
+"id": "fr-21",
+"context": "fr",
+"category": "food",
+"answer": "snail",
+"clue_text": "garlic butter dish",
+"emoji": [
+"1F9C4",
+"1F9C8",
+"1F37D"
+],
+"culture_note_en": "In France snails (escargots) are cooked with garlic butter and parsley, often for special meals.",
+"culture_note_th": "ในฝรั่งเศส หอยทาก (เอสการ์โก) ปรุงกับเนยกระเทียมและผักชีฝรั่ง มักกินในมื้อพิเศษ"
+},
+{
+"id": "fr-22",
+"context": "fr",
+"category": "food",
+"answer": "omelette",
+"clue_text": "beaten eggs, folded",
+"emoji": [
+"1F95A",
+"1F373",
+"1F9C0"
+],
+"culture_note_en": "Omelette is a French word. French chefs often say a simple omelette shows how good a cook is.",
+"culture_note_th": "omelette เป็นคำภาษาฝรั่งเศส เชฟฝรั่งเศสมักพูดว่าไข่เจียวธรรมดาจานเดียวก็บอกฝีมือคนทำได้"
+},
+{
+"id": "fr-23",
+"context": "fr",
+"category": "daily life",
+"answer": "picnic",
+"clue_text": "meal outdoors",
+"emoji": [
+"1F9FA",
+"1F333",
+"1F96A"
+],
+"culture_note_en": "The English word picnic comes from the French pique-nique. In summer French families love eating in parks.",
+"culture_note_th": "คำว่า picnic มาจากภาษาฝรั่งเศส pique-nique ในฤดูร้อนครอบครัวฝรั่งเศสชอบไปกินอาหารในสวน"
+},
+{
+"id": "fr-24",
+"context": "fr",
+"category": "arts",
+"answer": "statue",
+"clue_text": "gift to America",
+"emoji": [
+"1F381",
+"1F1FA-1F1F8",
+"1F526"
+],
+"culture_note_en": "The Statue of Liberty in New York was a gift from France to the United States in 1886.",
+"culture_note_th": "เทพีเสรีภาพในนิวยอร์กเป็นของขวัญจากฝรั่งเศสให้สหรัฐอเมริกาในปี 1886"
+},
+{
+"id": "fr-25",
+"context": "fr",
+"category": "etiquette",
+"answer": "hello",
+"clue_text": "say entering shops",
+"emoji": [
+"1F44B",
+"1F6CD",
+"1F60A"
+],
+"culture_note_en": "In France you say \"Bonjour\" when you enter a shop or get on a bus. Not saying it can seem rude.",
+"culture_note_th": "ในฝรั่งเศสต้องทักว่า Bonjour เมื่อเข้าร้านหรือขึ้นรถเมล์ ถ้าไม่ทักอาจดูเสียมารยาท"
+},
+{
+"id": "fr-26",
+"context": "fr",
+"category": "place",
+"answer": "market",
+"clue_text": "weekly outdoor shopping",
+"emoji": [
+"1F9FA",
+"1F345",
+"1F955"
+],
+"culture_note_en": "Many French towns have a weekly open-air market selling fresh fruit, vegetables, cheese and bread.",
+"culture_note_th": "เมืองส่วนใหญ่ในฝรั่งเศสมีตลาดกลางแจ้งสัปดาห์ละครั้ง ขายผักผลไม้สด ชีส และขนมปัง"
+},
+{
+"id": "fr-27",
+"context": "fr",
+"category": "place",
+"answer": "bakery",
+"clue_text": "bread shop",
+"emoji": [
+"1F35E",
+"1F950",
+"1F468-200D-1F373"
+],
+"culture_note_en": "By French law (1998), a shop can only be called a boulangerie if it bakes its bread on the premises.",
+"culture_note_th": "กฎหมายฝรั่งเศส (ปี 1998) กำหนดว่าร้านที่จะใช้ชื่อ boulangerie ต้องอบขนมปังเองในร้าน"
+},
+{
+"id": "fr-28",
+"context": "fr",
+"category": "arts",
+"answer": "designer",
+"clue_text": "creates new clothes",
+"emoji": [
+"1F457",
+"2702",
+"270F"
+],
+"culture_note_en": "French designer Coco Chanel made the \"little black dress\" famous in the 1920s.",
+"culture_note_th": "โคโค ชาแนล ดีไซเนอร์ชาวฝรั่งเศส ทำให้ชุดดำตัวเล็ก (little black dress) โด่งดังในทศวรรษ 1920"
+},
+{
+"id": "fr-29",
+"context": "fr",
+"category": "arts",
+"answer": "cinema",
+"clue_text": "watch films here",
+"emoji": [
+"1F39E",
+"1F4FD",
+"1F1EB-1F1F7"
+],
+"culture_note_en": "The Lumière brothers held the first public film show with paying audiences in Paris in 1895.",
+"culture_note_th": "พี่น้องลูมิแยร์จัดฉายภาพยนตร์ให้ผู้ชมซื้อตั๋วเข้าชมเป็นครั้งแรกที่ปารีสในปี 1895"
+},
+{
+"id": "fr-30",
+"context": "fr",
+"category": "food",
+"answer": "menu",
+"clue_text": "list of dishes",
+"emoji": [
+"1F4CB",
+"1F37D",
+"1F4D6"
+],
+"culture_note_en": "Menu is a French word. French restaurants often offer a set menu with a starter, main course and dessert.",
+"culture_note_th": "menu เป็นคำภาษาฝรั่งเศส ร้านอาหารฝรั่งเศสมักมีเมนูชุดที่มีอาหารเรียกน้ำย่อย จานหลัก และของหวาน"
+},
+{
+"id": "fr-31",
+"context": "fr",
+"category": "food",
+"answer": "dessert",
+"clue_text": "sweet after dinner",
+"emoji": [
+"1F370",
+"1F36E",
+"1F944"
+],
+"culture_note_en": "A traditional French meal goes: starter, main course, cheese, and finally dessert.",
+"culture_note_th": "มื้ออาหารฝรั่งเศสแบบดั้งเดิมเรียงเป็นอาหารเรียกน้ำย่อย จานหลัก ชีส แล้วปิดท้ายด้วยของหวาน"
+},
+{
+"id": "fr-32",
+"context": "fr",
+"category": "place",
+"answer": "restaurant",
+"clue_text": "dining out place",
+"emoji": [
+"1F37D",
+"1F468-200D-1F373",
+"1F4CB"
+],
+"culture_note_en": "Modern restaurants began in Paris in the 1700s. The word comes from French restaurer, \"to restore\".",
+"culture_note_th": "ร้านอาหารแบบสมัยใหม่เริ่มที่ปารีสในศตวรรษที่ 18 คำนี้มาจากภาษาฝรั่งเศส restaurer แปลว่าฟื้นฟูกำลัง"
+},
+{
+"id": "fr-33",
+"context": "fr",
+"category": "food",
+"answer": "mustard",
+"clue_text": "yellow sandwich sauce",
+"emoji": [
+"1F7E1",
+"1F944",
+"1F96A"
+],
+"culture_note_en": "The city of Dijon in Burgundy is famous for its strong mustard.",
+"culture_note_th": "เมืองดีฌงในแคว้นเบอร์กันดีขึ้นชื่อเรื่องมัสตาร์ดรสจัด"
+},
+{
+"id": "fr-34",
+"context": "fr",
+"category": "daily life",
+"answer": "meal",
+"clue_text": "eating together time",
+"emoji": [
+"1F37D",
+"1F46A",
+"23F0"
+],
+"culture_note_en": "In 2010 UNESCO listed the French gastronomic meal as cultural heritage. Family meals can last for hours.",
+"culture_note_th": "ปี 2010 ยูเนสโกขึ้นทะเบียนมื้ออาหารแบบฝรั่งเศสเป็นมรดกทางวัฒนธรรม มื้ออาหารในครอบครัวอาจยาวหลายชั่วโมง"
+},
+{
+"id": "fr-35",
+"context": "fr",
+"category": "daily life",
+"answer": "holiday",
+"clue_text": "summer time off",
+"emoji": [
+"1F3D6",
+"1F9F3",
+"2600"
+],
+"culture_note_en": "By law French workers get five weeks of paid holiday a year, and many go away in August.",
+"culture_note_th": "กฎหมายฝรั่งเศสให้ลูกจ้างลาพักร้อนได้ปีละ 5 สัปดาห์โดยได้รับค่าจ้าง หลายคนไปเที่ยวในเดือนสิงหาคม"
+},
+{
+"id": "fr-36",
+"context": "fr",
+"category": "festival",
+"answer": "festival",
+"clue_text": "Cannes in May",
+"emoji": [
+"1F3AC",
+"1F3C6",
+"1F31F"
+],
+"culture_note_en": "The Cannes Film Festival takes place every May on the French Riviera.",
+"culture_note_th": "เทศกาลภาพยนตร์เมืองคานส์จัดขึ้นทุกเดือนพฤษภาคมที่ชายฝั่งริเวียราของฝรั่งเศส"
+},
+{
+"id": "fr-37",
+"context": "fr",
+"category": "festival",
+"answer": "revolution",
+"clue_text": "14 July 1789",
+"emoji": [
+"1F386",
+"1F1EB-1F1F7",
+"1F3F0"
+],
+"culture_note_en": "On 14 July France celebrates the storming of the Bastille in 1789, the start of the French Revolution, with fireworks and parades.",
+"culture_note_th": "วันที่ 14 กรกฎาคม ฝรั่งเศสฉลองการบุกคุกบาสตีย์ในปี 1789 ซึ่งเป็นจุดเริ่มต้นของการปฏิวัติฝรั่งเศส มีพลุและขบวนพาเหรด"
+},
+{
+"id": "fr-38",
+"context": "fr",
+"category": "arts",
+"answer": "king",
+"clue_text": "Versailles royal ruler",
+"emoji": [
+"1F451",
+"2600",
+"1F3F0"
+],
+"culture_note_en": "Louis XIV, called \"the Sun King\", built the Palace of Versailles.",
+"culture_note_th": "พระเจ้าหลุยส์ที่ 14 ที่ได้สมญาว่า \"ราชาแห่งดวงอาทิตย์\" เป็นผู้สร้างพระราชวังแวร์ซาย"
+},
+{
+"id": "fr-39",
+"context": "fr",
+"category": "arts",
+"answer": "comic",
+"clue_text": "picture story book",
+"emoji": [
+"1F4AC",
+"1F4DA",
+"1F4A5"
+],
+"culture_note_en": "France and Belgium love comic books (bandes dessinées). Asterix is French, and Angoulême hosts a big comics festival.",
+"culture_note_th": "ฝรั่งเศสและเบลเยียมนิยมหนังสือการ์ตูน (bande dessinée) มาก แอสเทอริกซ์เป็นการ์ตูนฝรั่งเศส และเมืองอองกูแลมมีเทศกาลการ์ตูนใหญ่"
+},
+{
+"id": "fr-40",
+"context": "fr",
+"category": "arts",
+"answer": "rooster",
+"clue_text": "national animal symbol",
+"emoji": [
+"1F1EB-1F1F7",
+"26BD",
+"1F305"
+],
+"culture_note_en": "The Gallic rooster is a national symbol of France and often appears on French sports shirts.",
+"culture_note_th": "ไก่ตัวผู้แบบกอลเป็นสัญลักษณ์ประจำชาติฝรั่งเศส มักอยู่บนเสื้อทีมกีฬาฝรั่งเศส"
+},
+{
+"id": "ru-21",
+"context": "ru",
+"category": "sport",
+"answer": "hockey",
+"clue_text": "ice stick sport",
+"emoji": [
+"1F9CA",
+"1F945",
+"1F3C6"
+],
+"culture_note_en": "Ice hockey is one of the most popular sports in Russia.",
+"culture_note_th": "ฮอกกี้น้ำแข็งเป็นกีฬายอดนิยมอันดับต้น ๆ ของรัสเซีย"
+},
+{
+"id": "ru-22",
+"context": "ru",
+"category": "sport",
+"answer": "skating",
+"clue_text": "dancing on ice",
+"emoji": [
+"1F9CA",
+"1FA70",
+"2744"
+],
+"culture_note_en": "Figure skating is very popular in Russia, and Russian skaters have won many Olympic medals.",
+"culture_note_th": "สเกตลีลาเป็นที่นิยมมากในรัสเซีย นักสเกตรัสเซียได้เหรียญโอลิมปิกมาแล้วมากมาย"
+},
+{
+"id": "ru-23",
+"context": "ru",
+"category": "place",
+"answer": "space",
+"clue_text": "beyond the sky",
+"emoji": [
+"1F680",
+"1F30D",
+"2B50"
+],
+"culture_note_en": "Yuri Gagarin became the first human in space on 12 April 1961. Russia celebrates this day as Cosmonautics Day.",
+"culture_note_th": "ยูริ กาการิน เป็นมนุษย์คนแรกที่ขึ้นสู่อวกาศเมื่อ 12 เมษายน 1961 รัสเซียฉลองวันนี้เป็นวันนักบินอวกาศ"
+},
+{
+"id": "ru-24",
+"context": "ru",
+"category": "place",
+"answer": "satellite",
+"clue_text": "orbits the Earth",
+"emoji": [
+"1F30D",
+"1F4E1",
+"1F680"
+],
+"culture_note_en": "In 1957 the Soviet Union launched Sputnik 1, the first artificial satellite.",
+"culture_note_th": "ปี 1957 สหภาพโซเวียตส่งสปุตนิก 1 ดาวเทียมดวงแรกของโลกขึ้นสู่อวกาศ"
+},
+{
+"id": "ru-25",
+"context": "ru",
+"category": "daily life",
+"answer": "bear",
+"clue_text": "big forest animal",
+"emoji": [
+"1F332",
+"1F36F",
+"1F1F7-1F1FA"
+],
+"culture_note_en": "The brown bear is a well-known symbol of Russia. Misha the bear was the mascot of the 1980 Moscow Olympics.",
+"culture_note_th": "หมีสีน้ำตาลเป็นสัญลักษณ์ที่คนทั่วโลกนึกถึงรัสเซีย หมีมิชาเป็นมาสคอตโอลิมปิกมอสโก 1980"
+},
+{
+"id": "ru-26",
+"context": "ru",
+"category": "place",
+"answer": "train",
+"clue_text": "Trans-Siberian ride",
+"emoji": [
+"1F6E4",
+"1F5FA",
+"23F3"
+],
+"culture_note_en": "The Trans-Siberian Railway runs about 9,300 km from Moscow to Vladivostok; the whole trip takes about a week.",
+"culture_note_th": "ทางรถไฟสายทรานส์ไซบีเรียยาวราว 9,300 กิโลเมตร จากมอสโกถึงวลาดิวอสต็อก นั่งตลอดสายใช้เวลาราวหนึ่งสัปดาห์"
+},
+{
+"id": "ru-27",
+"context": "ru",
+"category": "place",
+"answer": "square",
+"clue_text": "big open place",
+"emoji": [
+"1F3F0",
+"1F1F7-1F1FA",
+"1F6B6"
+],
+"culture_note_en": "Red Square is the heart of Moscow. In old Russian, krasnaya meant \"beautiful\" as well as \"red\".",
+"culture_note_th": "จัตุรัสแดงคือหัวใจของกรุงมอสโก ในภาษารัสเซียโบราณ krasnaya แปลได้ทั้ง \"แดง\" และ \"สวยงาม\""
+},
+{
+"id": "ru-28",
+"context": "ru",
+"category": "place",
+"answer": "church",
+"clue_text": "colourful onion domes",
+"emoji": [
+"1F9C5",
+"1F308",
+"1F514"
+],
+"culture_note_en": "St Basil’s Cathedral on Red Square is famous for its colourful onion-shaped domes.",
+"culture_note_th": "มหาวิหารเซนต์บาซิลที่จัตุรัสแดงขึ้นชื่อเรื่องโดมทรงหัวหอมหลากสี"
+},
+{
+"id": "ru-29",
+"context": "ru",
+"category": "arts",
+"answer": "poet",
+"clue_text": "writes in verse",
+"emoji": [
+"1F4DC",
+"270D",
+"1F339"
+],
+"culture_note_en": "Alexander Pushkin is Russia’s best-loved poet, and many Russians learn his poems by heart at school.",
+"culture_note_th": "อเล็กซานเดอร์ พุชกิน เป็นกวีที่ชาวรัสเซียรักที่สุด หลายคนท่องบทกวีของเขาได้ตั้งแต่สมัยเรียน"
+},
+{
+"id": "ru-30",
+"context": "ru",
+"category": "arts",
+"answer": "composer",
+"clue_text": "writes music",
+"emoji": [
+"1F3BC",
+"1F3B9",
+"1FA70"
+],
+"culture_note_en": "Tchaikovsky composed The Nutcracker, a ballet often performed at Christmas and New Year.",
+"culture_note_th": "ไชคอฟสกีประพันธ์ดนตรีบัลเลต์เรื่องเดอะนัตแครกเกอร์ ซึ่งมักแสดงช่วงคริสต์มาสและปีใหม่"
+},
+{
+"id": "ru-31",
+"context": "ru",
+"category": "food",
+"answer": "salad",
+"clue_text": "potato, egg, mayonnaise",
+"emoji": [
+"1F954",
+"1F955",
+"1F95A"
+],
+"culture_note_en": "Olivier salad (potatoes, carrots, eggs, peas and mayonnaise) is on almost every Russian New Year table.",
+"culture_note_th": "สลัดโอลิวิเย (มันฝรั่ง แครอต ไข่ ถั่วลันเตา และมายองเนส) แทบจะอยู่บนโต๊ะอาหารปีใหม่ของทุกบ้านในรัสเซีย"
+},
+{
+"id": "ru-32",
+"context": "ru",
+"category": "food",
+"answer": "beetroot",
+"clue_text": "purple borscht vegetable",
+"emoji": [
+"1F372",
+"1F7E3",
+"1F944"
+],
+"culture_note_en": "Borscht soup gets its deep red-purple colour from beetroot.",
+"culture_note_th": "ซุปบอร์ชได้สีแดงอมม่วงเข้มมาจากหัวบีตรูต"
+},
+{
+"id": "ru-33",
+"context": "ru",
+"category": "food",
+"answer": "mushroom",
+"clue_text": "forest picking hobby",
+"emoji": [
+"1F332",
+"1F9FA",
+"1F342"
+],
+"culture_note_en": "Many Russians go mushroom picking in the forest in late summer and autumn.",
+"culture_note_th": "ชาวรัสเซียจำนวนมากชอบเข้าป่าไปเก็บเห็ดช่วงปลายฤดูร้อนและฤดูใบไม้ร่วง"
+},
+{
+"id": "ru-34",
+"context": "ru",
+"category": "food",
+"answer": "honey",
+"clue_text": "sweet from bees",
+"emoji": [
+"1F41D",
+"1F370",
+"1F33C"
+],
+"culture_note_en": "Medovik, a layered honey cake, is a favourite Russian dessert.",
+"culture_note_th": "เมโดวิก เค้กน้ำผึ้งแบบซ้อนชั้น เป็นของหวานยอดนิยมของรัสเซีย"
+},
+{
+"id": "ru-35",
+"context": "ru",
+"category": "daily life",
+"answer": "coat",
+"clue_text": "warm winter clothing",
+"emoji": [
+"2744",
+"1F9E3",
+"1F976"
+],
+"culture_note_en": "Russian winters are long, and in Siberia temperatures can drop below −30°C, so people wear thick coats.",
+"culture_note_th": "ฤดูหนาวในรัสเซียยาวนาน ในไซบีเรียอุณหภูมิอาจต่ำกว่า −30 องศาเซลเซียส ผู้คนจึงใส่เสื้อโค้ตหนา"
+},
+{
+"id": "ru-36",
+"context": "ru",
+"category": "daily life",
+"answer": "birch",
+"clue_text": "white-bark tree",
+"emoji": [
+"1F333",
+"26AA",
+"1F1F7-1F1FA"
+],
+"culture_note_en": "The birch tree, with its white bark, is a symbol of Russia and appears in many folk songs and poems.",
+"culture_note_th": "ต้นเบิร์ชเปลือกขาวเป็นสัญลักษณ์ของรัสเซีย และปรากฏในเพลงพื้นบ้านและบทกวีมากมาย"
+},
+{
+"id": "ru-37",
+"context": "ru",
+"category": "festival",
+"answer": "tree",
+"clue_text": "New Year decoration",
+"emoji": [
+"1F381",
+"2B50",
+"1F386"
+],
+"culture_note_en": "Russians decorate a New Year tree (yolka); gifts appear on the night of 31 December. Orthodox Christmas is on 7 January.",
+"culture_note_th": "ชาวรัสเซียประดับต้นไม้ปีใหม่ (ยอลกา) และของขวัญจะมาในคืนวันที่ 31 ธันวาคม ส่วนคริสต์มาสนิกายออร์โธดอกซ์ตรงกับ 7 มกราคม"
+},
+{
+"id": "ru-38",
+"context": "ru",
+"category": "festival",
+"answer": "grandfather",
+"clue_text": "New Year gift-bringer",
+"emoji": [
+"1F474",
+"2744",
+"1F381"
+],
+"culture_note_en": "Ded Moroz (Grandfather Frost) brings New Year gifts with his granddaughter Snegurochka, the Snow Maiden.",
+"culture_note_th": "เดด โมรอซ (ปู่น้ำแข็ง) นำของขวัญปีใหม่มาให้เด็ก ๆ พร้อมหลานสาวชื่อสเนกูรอชกา สาวหิมะ"
+},
+{
+"id": "ru-39",
+"context": "ru",
+"category": "arts",
+"answer": "cartoon",
+"clue_text": "animated TV show",
+"emoji": [
+"1F4FA",
+"1F43A",
+"1F430"
+],
+"culture_note_en": "Soviet cartoons such as \"Nu, pogodi!\" (a wolf chasing a hare) and Cheburashka are still loved today.",
+"culture_note_th": "การ์ตูนยุคโซเวียตอย่าง \"นู โปโกดี!\" (หมาป่าไล่จับกระต่าย) และเชบูรัชกา ยังเป็นที่รักจนถึงทุกวันนี้"
+},
+{
+"id": "ru-40",
+"context": "ru",
+"category": "etiquette",
+"answer": "toast",
+"clue_text": "short celebration speech",
+"emoji": [
+"1F5E3",
+"1F964",
+"1F389"
+],
+"culture_note_en": "At celebrations Russians give warm, sometimes long toasts, wishing everyone health and happiness.",
+"culture_note_th": "ในงานเลี้ยง ชาวรัสเซียจะกล่าวคำอวยพร (toast) ที่อบอุ่นและบางครั้งยาวมาก อวยพรให้ทุกคนสุขภาพดีและมีความสุข"
+},
+{
+"id": "ko-21",
+"context": "ko",
+"category": "food",
+"answer": "rice",
+"clue_text": "eaten every meal",
+"emoji": [
+"1F963",
+"1F962",
+"1F44B"
+],
+"culture_note_en": "Asking \"Have you eaten?\" is a common friendly greeting in Korea, because rice is part of every meal.",
+"culture_note_th": "คำถาม \"กินข้าวหรือยัง\" เป็นคำทักทายที่เป็นกันเองในเกาหลี เพราะข้าวอยู่ในทุกมื้อ"
+},
+{
+"id": "ko-22",
+"context": "ko",
+"category": "arts",
+"answer": "dance",
+"clue_text": "K-pop group moves",
+"emoji": [
+"1F3A4",
+"1F4F1",
+"1F3B6"
+],
+"culture_note_en": "Fans around the world learn and film themselves doing K-pop dance covers.",
+"culture_note_th": "แฟนเคป็อปทั่วโลกฝึกเต้นตามและถ่ายคลิปเต้นคัฟเวอร์"
+},
+{
+"id": "ko-23",
+"context": "ko",
+"category": "daily life",
+"answer": "game",
+"clue_text": "PC bang fun",
+"emoji": [
+"1F5A5",
+"1F3C6",
+"1F3A7"
+],
+"culture_note_en": "Korea is famous for esports, and PC bangs (internet cafés) are popular places to play.",
+"culture_note_th": "เกาหลีขึ้นชื่อเรื่องอีสปอร์ต และพีซีบัง (ร้านอินเทอร์เน็ต) เป็นที่นิยมสำหรับเล่นเกม"
+},
+{
+"id": "ko-24",
+"context": "ko",
+"category": "food",
+"answer": "chicken",
+"clue_text": "crispy fried delivery",
+"emoji": [
+"1F525",
+"1F962",
+"1F4E6"
+],
+"culture_note_en": "Korean fried chicken is extremely popular and is often delivered to homes, parks and even riversides.",
+"culture_note_th": "ไก่ทอดเกาหลีเป็นที่นิยมมาก และสั่งส่งได้ทั้งที่บ้าน สวนสาธารณะ หรือแม้แต่ริมแม่น้ำ"
+},
+{
+"id": "ko-25",
+"context": "ko",
+"category": "place",
+"answer": "temple",
+"clue_text": "monks live here",
+"emoji": [
+"1F64F",
+"1F514",
+"26F0"
+],
+"culture_note_en": "Templestay programmes let visitors live like Buddhist monks for a day or two in a mountain temple.",
+"culture_note_th": "โครงการเทมเปิลสเตย์เปิดให้นักท่องเที่ยวใช้ชีวิตแบบพระสงฆ์ในวัดบนภูเขาหนึ่งถึงสองวัน"
+},
+{
+"id": "ko-26",
+"context": "ko",
+"category": "place",
+"answer": "village",
+"clue_text": "traditional hanok homes",
+"emoji": [
+"1F3E0",
+"1F333",
+"1F4F7"
+],
+"culture_note_en": "Bukchon Hanok Village in Seoul has hundreds of traditional wooden houses that people still live in.",
+"culture_note_th": "หมู่บ้านบุกชอนฮันอกในโซลมีบ้านไม้แบบดั้งเดิมหลายร้อยหลังที่ยังมีคนอาศัยอยู่"
+},
+{
+"id": "ko-27",
+"context": "ko",
+"category": "place",
+"answer": "island",
+"clue_text": "volcanic Jeju getaway",
+"emoji": [
+"1F30B",
+"1F34A",
+"1F30A"
+],
+"culture_note_en": "Jeju Island was formed by a volcano and is famous for its tangerines and beaches.",
+"culture_note_th": "เกาะเชจูเกิดจากภูเขาไฟ ขึ้นชื่อเรื่องส้มและชายหาด"
+},
+{
+"id": "ko-28",
+"context": "ko",
+"category": "arts",
+"answer": "fan",
+"clue_text": "traditional dance prop",
+"emoji": [
+"1F338",
+"1F483",
+"1F33A"
+],
+"culture_note_en": "In the fan dance (buchaechum), dancers in hanbok move painted fans to make flower shapes.",
+"culture_note_th": "ในระบำพัด (บูแชชุม) นักเต้นในชุดฮันบกเคลื่อนพัดลายดอกไม้ให้เป็นรูปดอกไม้บาน"
+},
+{
+"id": "ko-29",
+"context": "ko",
+"category": "arts",
+"answer": "drum",
+"clue_text": "samul nori instrument",
+"emoji": [
+"1F3B6",
+"1F44F",
+"26C8"
+],
+"culture_note_en": "Samul nori uses four percussion instruments that stand for weather: rain, wind, thunder and clouds.",
+"culture_note_th": "ซามุลโนรีใช้เครื่องตี 4 ชนิดแทนสภาพอากาศ ได้แก่ ฝน ลม ฟ้าร้อง และเมฆ"
+},
+{
+"id": "ko-30",
+"context": "ko",
+"category": "daily life",
+"answer": "age",
+"clue_text": "how old",
+"emoji": [
+"1F382",
+"1F522",
+"1F4C5"
+],
+"culture_note_en": "Koreans used to count babies as one year old at birth. In 2023 the law switched to the international age system.",
+"culture_note_th": "เดิมคนเกาหลีนับว่าเด็กแรกเกิดอายุ 1 ขวบ แต่ปี 2023 กฎหมายเปลี่ยนมาใช้การนับอายุแบบสากล"
+},
+{
+"id": "ko-31",
+"context": "ko",
+"category": "etiquette",
+"answer": "elder",
+"clue_text": "older respected person",
+"emoji": [
+"1F475",
+"1F64C",
+"1F64F"
+],
+"culture_note_en": "Koreans use polite speech with elders and give or receive things with two hands.",
+"culture_note_th": "คนเกาหลีใช้ภาษาสุภาพกับผู้ใหญ่ และยื่นหรือรับของด้วยสองมือ"
+},
+{
+"id": "ko-32",
+"context": "ko",
+"category": "daily life",
+"answer": "floor",
+"clue_text": "heated, sit, sleep",
+"emoji": [
+"1F525",
+"1F3E0",
+"1F6CF"
+],
+"culture_note_en": "Ondol is traditional underfloor heating, so Koreans often sit and even sleep on the warm floor.",
+"culture_note_th": "ออนดลคือระบบทำความร้อนใต้พื้นแบบดั้งเดิม คนเกาหลีจึงนิยมนั่งและนอนบนพื้นที่อุ่น"
+},
+{
+"id": "ko-33",
+"context": "ko",
+"category": "food",
+"answer": "seaweed",
+"clue_text": "birthday soup ingredient",
+"emoji": [
+"1F372",
+"1F382",
+"1F30A"
+],
+"culture_note_en": "Koreans eat seaweed soup (miyeokguk) on their birthday.",
+"culture_note_th": "คนเกาหลีกินซุปสาหร่าย (มียอกกุก) ในวันเกิด"
+},
+{
+"id": "ko-34",
+"context": "ko",
+"category": "food",
+"answer": "chilli",
+"clue_text": "red spicy paste",
+"emoji": [
+"1F525",
+"1F534",
+"1FAD9"
+],
+"culture_note_en": "Gochujang (red chilli paste) and chilli powder are used in many Korean dishes, including kimchi.",
+"culture_note_th": "โคชูจัง (ซอสพริกแดง) และพริกป่นใช้ในอาหารเกาหลีหลายอย่าง รวมถึงกิมจิ"
+},
+{
+"id": "ko-35",
+"context": "ko",
+"category": "festival",
+"answer": "mud",
+"clue_text": "Boryeong summer festival",
+"emoji": [
+"1F7E4",
+"1F3D6",
+"1F938"
+],
+"culture_note_en": "At the Boryeong Mud Festival every July, people play in mineral-rich mud by the sea.",
+"culture_note_th": "ในเทศกาลโคลนโพรยองทุกเดือนกรกฎาคม ผู้คนเล่นโคลนที่อุดมด้วยแร่ธาตุริมทะเล"
+},
+{
+"id": "ko-36",
+"context": "ko",
+"category": "place",
+"answer": "subway",
+"clue_text": "Seoul underground train",
+"emoji": [
+"1F5FA",
+"1F4F6",
+"1F3D9"
+],
+"culture_note_en": "Seoul’s subway is one of the busiest in the world; it is clean, fast and has Wi-Fi.",
+"culture_note_th": "รถไฟใต้ดินโซลเป็นหนึ่งในระบบที่มีผู้ใช้มากที่สุดในโลก สะอาด รวดเร็ว และมีไวไฟ"
+},
+{
+"id": "ko-37",
+"context": "ko",
+"category": "daily life",
+"answer": "phone",
+"clue_text": "smart device, selfies",
+"emoji": [
+"1F4F6",
+"1F933",
+"1F4AC"
+],
+"culture_note_en": "South Korea has one of the highest smartphone ownership rates in the world, and Samsung is a Korean company.",
+"culture_note_th": "เกาหลีใต้เป็นประเทศที่คนมีสมาร์ตโฟนสูงที่สุดประเทศหนึ่งของโลก และซัมซุงเป็นบริษัทของเกาหลี"
+},
+{
+"id": "ko-38",
+"context": "ko",
+"category": "festival",
+"answer": "blossom",
+"clue_text": "spring pink flowers",
+"emoji": [
+"1F33C",
+"1F333",
+"1F4F8"
+],
+"culture_note_en": "Every spring Korea holds cherry blossom festivals; the biggest is in Jinhae.",
+"culture_note_th": "ทุกฤดูใบไม้ผลิ เกาหลีจัดเทศกาลดอกซากุระ งานใหญ่ที่สุดอยู่ที่เมืองชินแฮ"
+},
+{
+"id": "ko-39",
+"context": "ko",
+"category": "sport",
+"answer": "hiking",
+"clue_text": "walking up mountains",
+"emoji": [
+"1F97E",
+"26F0",
+"1F392"
+],
+"culture_note_en": "About 70% of Korea is mountains, and hiking is one of the most popular hobbies.",
+"culture_note_th": "พื้นที่ราว 70% ของเกาหลีเป็นภูเขา การเดินป่าขึ้นเขาจึงเป็นงานอดิเรกยอดนิยม"
+},
+{
+"id": "ko-40",
+"context": "ko",
+"category": "sport",
+"answer": "archery",
+"clue_text": "Olympic target sport",
+"emoji": [
+"1F3AF",
+"1F3C5",
+"1F947"
+],
+"culture_note_en": "South Korean archers have won many Olympic gold medals.",
+"culture_note_th": "นักยิงธนูเกาหลีใต้คว้าเหรียญทองโอลิมปิกมาแล้วมากมาย"
+},
+{
+"id": "zh-21",
+"context": "zh",
+"category": "daily life",
+"answer": "red",
+"clue_text": "lucky colour",
+"emoji": [
+"1F9E7",
+"1F3EE",
+"1F9E8"
+],
+"culture_note_en": "In China red is the colour of good luck and happiness, used at New Year and weddings.",
+"culture_note_th": "ในจีน สีแดงเป็นสีแห่งโชคลาภและความสุข ใช้ในเทศกาลปีใหม่และงานแต่งงาน"
+},
+{
+"id": "zh-22",
+"context": "zh",
+"category": "daily life",
+"answer": "number",
+"clue_text": "lucky eight",
+"emoji": [
+"1F522",
+"1F3E2",
+"1F340"
+],
+"culture_note_en": "Eight is a lucky number because it sounds like \"get rich\"; four is unlucky because it sounds like \"death\".",
+"culture_note_th": "เลข 8 เป็นเลขมงคลเพราะออกเสียงคล้าย \"ร่ำรวย\" ส่วนเลข 4 ไม่เป็นมงคลเพราะเสียงคล้าย \"ตาย\""
+},
+{
+"id": "zh-23",
+"context": "zh",
+"category": "food",
+"answer": "fish",
+"clue_text": "New Year dish",
+"emoji": [
+"1F37D",
+"1F38A",
+"1F4B0"
+],
+"culture_note_en": "Fish is eaten at Chinese New Year because yú (fish) sounds like \"surplus\": having more than enough every year.",
+"culture_note_th": "คนจีนกินปลาในวันตรุษจีน เพราะคำว่า ยฺหวี (ปลา) เสียงคล้าย \"เหลือกินเหลือใช้\" ทุกปี"
+},
+{
+"id": "zh-24",
+"context": "zh",
+"category": "food",
+"answer": "tofu",
+"clue_text": "soybean curd",
+"emoji": [
+"1F331",
+"2B1C",
+"1F962"
+],
+"culture_note_en": "According to tradition, tofu was invented in China more than 2,000 years ago.",
+"culture_note_th": "ตามตำนาน เต้าหู้ถือกำเนิดในจีนเมื่อกว่า 2,000 ปีก่อน"
+},
+{
+"id": "zh-25",
+"context": "zh",
+"category": "food",
+"answer": "orange",
+"clue_text": "lucky gold fruit",
+"emoji": [
+"1F7E0",
+"1F4B0",
+"1F9E7"
+],
+"culture_note_en": "People give mandarin oranges at Chinese New Year because their name sounds like \"luck\" and their colour looks like gold.",
+"culture_note_th": "คนจีนให้ส้มกันในวันตรุษจีน เพราะชื่อส้มเสียงคล้าย \"โชคดี\" และสีเหมือนทอง"
+},
+{
+"id": "zh-26",
+"context": "zh",
+"category": "festival",
+"answer": "lion",
+"clue_text": "New Year dance",
+"emoji": [
+"1F941",
+"1F483",
+"1F9E8"
+],
+"culture_note_en": "The lion dance is performed at Chinese New Year to bring good luck and scare away bad luck.",
+"culture_note_th": "การเชิดสิงโตจัดในวันตรุษจีนเพื่อเรียกโชคดีและไล่สิ่งไม่ดี"
+},
+{
+"id": "zh-27",
+"context": "zh",
+"category": "festival",
+"answer": "boat",
+"clue_text": "dragon race",
+"emoji": [
+"1F409",
+"1F6A3",
+"1F359"
+],
+"culture_note_en": "At the Dragon Boat Festival, teams race long boats and people eat zongzi (sticky rice parcels).",
+"culture_note_th": "ในเทศกาลไหว้บ๊ะจ่าง (เรือมังกร) ทีมต่าง ๆ แข่งเรือยาว และผู้คนกินบ๊ะจ่าง"
+},
+{
+"id": "zh-28",
+"context": "zh",
+"category": "arts",
+"answer": "paper",
+"clue_text": "Cai Lun invention",
+"emoji": [
+"1F4DC",
+"1F333",
+"1F4DA"
+],
+"culture_note_en": "Paper was invented in China; Cai Lun improved the method around the year 105.",
+"culture_note_th": "กระดาษถือกำเนิดในจีน และไช่หลุนพัฒนาวิธีทำกระดาษเมื่อราวปี ค.ศ. 105"
+},
+{
+"id": "zh-29",
+"context": "zh",
+"category": "daily life",
+"answer": "compass",
+"clue_text": "points north",
+"emoji": [
+"1F5FA",
+"1F9F2",
+"2B06"
+],
+"culture_note_en": "The magnetic compass was invented in China and later helped sailors travel the world.",
+"culture_note_th": "เข็มทิศแม่เหล็กถือกำเนิดในจีน และต่อมาช่วยให้นักเดินเรือเดินทางไปทั่วโลก"
+},
+{
+"id": "zh-30",
+"context": "zh",
+"category": "sport",
+"answer": "exercise",
+"clue_text": "morning tai chi",
+"emoji": [
+"1F333",
+"1F305",
+"1F9D3"
+],
+"culture_note_en": "In the morning many people in China practise tai chi or dance together in parks.",
+"culture_note_th": "ตอนเช้าชาวจีนจำนวนมากรำไทเก๊กหรือเต้นรำด้วยกันในสวนสาธารณะ"
+},
+{
+"id": "zh-31",
+"context": "zh",
+"category": "sport",
+"answer": "badminton",
+"clue_text": "shuttlecock racket sport",
+"emoji": [
+"1F3C6",
+"1FAB6",
+"1F1E8-1F1F3"
+],
+"culture_note_en": "China has won many world and Olympic badminton titles.",
+"culture_note_th": "จีนคว้าแชมป์แบดมินตันระดับโลกและโอลิมปิกมาแล้วหลายครั้ง"
+},
+{
+"id": "zh-32",
+"context": "zh",
+"category": "place",
+"answer": "river",
+"clue_text": "Yangtze or Yellow",
+"emoji": [
+"1F30A",
+"26F0",
+"1F6A2"
+],
+"culture_note_en": "The Yangtze is the longest river in Asia, at about 6,300 km.",
+"culture_note_th": "แม่น้ำแยงซีเป็นแม่น้ำที่ยาวที่สุดในเอเชีย ยาวราว 6,300 กิโลเมตร"
+},
+{
+"id": "zh-33",
+"context": "zh",
+"category": "daily life",
+"answer": "bicycle",
+"clue_text": "two-wheel ride",
+"emoji": [
+"1F3D9",
+"1F4F1",
+"1F6A6"
+],
+"culture_note_en": "China was once called \"the kingdom of bicycles\". Today people unlock shared bikes with their phones.",
+"culture_note_th": "จีนเคยได้ชื่อว่า \"อาณาจักรจักรยาน\" ปัจจุบันผู้คนปลดล็อกจักรยานเช่าร่วมด้วยมือถือ"
+},
+{
+"id": "zh-34",
+"context": "zh",
+"category": "food",
+"answer": "duck",
+"clue_text": "Peking roast dish",
+"emoji": [
+"1F525",
+"1F962",
+"1F1E8-1F1F3"
+],
+"culture_note_en": "Peking (Beijing) roast duck is eaten wrapped in thin pancakes with spring onion and sweet sauce.",
+"culture_note_th": "เป็ดปักกิ่งกินโดยห่อแผ่นแป้งบางกับต้นหอมและซอสหวาน"
+},
+{
+"id": "zh-35",
+"context": "zh",
+"category": "food",
+"answer": "bun",
+"clue_text": "steamed bread roll",
+"emoji": [
+"2668",
+"1F35E",
+"1F962"
+],
+"culture_note_en": "Baozi are steamed buns with fillings, a popular breakfast in China.",
+"culture_note_th": "เปาจื่อ (ซาลาเปา) คือขนมปังนึ่งมีไส้ เป็นอาหารเช้ายอดนิยมในจีน"
+},
+{
+"id": "zh-36",
+"context": "zh",
+"category": "arts",
+"answer": "puppet",
+"clue_text": "shadow play figure",
+"emoji": [
+"1F3AD",
+"1F56F",
+"1F590"
+],
+"culture_note_en": "Chinese shadow puppetry was added to UNESCO’s cultural heritage list in 2011.",
+"culture_note_th": "หนังเงาจีนได้รับการขึ้นทะเบียนเป็นมรดกทางวัฒนธรรมของยูเนสโกในปี 2011"
+},
+{
+"id": "zh-37",
+"context": "zh",
+"category": "festival",
+"answer": "spring",
+"clue_text": "New Year festival",
+"emoji": [
+"1F9E8",
+"1F9E7",
+"1F338"
+],
+"culture_note_en": "Chinese New Year is also called the Spring Festival. Hundreds of millions of people travel home to see their families.",
+"culture_note_th": "ตรุษจีนมีอีกชื่อว่าเทศกาลฤดูใบไม้ผลิ ผู้คนหลายร้อยล้านคนเดินทางกลับบ้านไปหาครอบครัว"
+},
+{
+"id": "zh-38",
+"context": "zh",
+"category": "daily life",
+"answer": "family",
+"clue_text": "New Year reunion",
+"emoji": [
+"1F3E0",
+"1F37D",
+"1F68B"
+],
+"culture_note_en": "On Chinese New Year’s Eve families have a big reunion dinner, even if they live far apart.",
+"culture_note_th": "ในคืนก่อนวันตรุษจีน ครอบครัวจะกินข้าวพร้อมหน้ากัน แม้ปกติจะอยู่ไกลกันก็ตาม"
+},
+{
+"id": "zh-39",
+"context": "zh",
+"category": "food",
+"answer": "pepper",
+"clue_text": "numbing Sichuan spice",
+"emoji": [
+"1F336",
+"1F372",
+"1F445"
+],
+"culture_note_en": "Sichuan pepper makes your mouth tingle and feel numb; it is used in hotpot and many Sichuan dishes.",
+"culture_note_th": "พริกหมาล่าเสฉวนทำให้ปากซ่าและชา ใช้ในหม้อไฟและอาหารเสฉวนหลายอย่าง"
+},
+{
+"id": "zh-40",
+"context": "zh",
+"category": "arts",
+"answer": "warrior",
+"clue_text": "terracotta army soldier",
+"emoji": [
+"1F6E1",
+"1F3FA",
+"1F1E8-1F1F3"
+],
+"culture_note_en": "The Terracotta Army in Xi’an is thousands of clay soldiers guarding the tomb of the first emperor, Qin Shi Huang. Farmers found it in 1974.",
+"culture_note_th": "กองทัพทหารดินเผาที่ซีอานคือรูปปั้นทหารหลายพันตัวเฝ้าสุสานจิ๋นซีฮ่องเต้ ชาวนาค้นพบในปี 1974"
 }
 ];

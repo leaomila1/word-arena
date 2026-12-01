@@ -12,6 +12,7 @@ DATA = ROOT / 'server' / 'data'
 VOCAB_CAP, TOP = 20000, 5000
 BLOCK = {'naked','nude','nudes','nudity','porno','xxx','erotic','orgasm','horny','lesbian','gay','incest','underage','fetish','bondage','hentai','milf','stripper','masturbation','masturbate','dildo','condom','condoms','genital','genitals','breast','breasts','nipple','nipples','butt','booty','anal','oral','sperm','semen','erection','hooker','prostitute','prostitution','escort','escorts','kinky','seductive','sensual','lust','slutty','thong','lingerie','bra','panties','cocaine','heroin','meth','weed','marijuana','suicide','kill','killed','killing','murder','gun','guns','rifle','bomb','bombs','terrorist','terrorism','nazi','hitler','drunk','vodka','beer','alcohol','cigarette','cigarettes','teen','teens','hot','sexual','sexually','cock','balls','bastards','motherfucker','fucking','fucked','shitty','bullshit','wtf','omg','lol','lmao',''}
 BLOCK |= {'fuck','shit','cunt','bitch','asshole','dick','pussy','whore','slut','porn','sex','sexy','ass','cum','tit','tits','nigga','nigger','fag','faggot','rape','penis','vagina','boobs','damn','hell','bastard','crap','piss'}
+BLOCK |= {'opium','champagne','wine','wines','whisky','whiskey','rum','gin','pint','pints','ale','brewery','liquor','drugs','drug'}
 
 rows = [r for r in csv.DictReader(open(ROOT / 'content/words.csv', encoding='utf-8')) if r['teacher_approved'] == 'yes']
 nlp = spacy.load('en_core_web_lg', disable=['parser', 'ner'])
