@@ -51,9 +51,12 @@ export function mysteryBox(net, view = {}, { onLetters } = {}) {
 
 export function revealCard(r, { compact = false } = {}) {
   const isle = h('div', { class: 'float-island', style: `position:relative;width:${compact ? 46 : 22}%;margin:0 auto` });
-  isle.innerHTML = islandSvg({ flag: FLAGS[r.context], seed: r.answer.length * 13 + 5, trees: 3 });
+  const flag = r.flag || FLAGS[r.context];
+  isle.innerHTML = islandSvg({ flag, ctx: r.context, seed: r.answer.length * 13 + 5, trees: 3 });
   return h('div', { class: 'card stack center pop', style: 'display:flex;flex-direction:column;align-items:center' },
-    h('p', { class: 'head muted', style: 'margin:0;font-size:22px' }, `The answer · ${CONTEXTS[r.context] ?? ''}`),
+    h('p', { class: 'head muted row center', style: 'margin:0;font-size:22px;gap:8px' },
+      `The answer · ${CONTEXTS[r.context] ?? ''}${r.country ? ` · ${r.country}` : ''}`,
+      r.country ? h('img', { src: `vendor/openmoji/${flag}.svg`, alt: '', style: 'width:1.6em;height:1.6em' }) : null),
     h('div', { class: 'answer', style: compact ? 'font-size:52px' : '' }, r.answer.toUpperCase()),
     r.winnerName ? h('p', { class: 'head', style: `margin:0;font-size:${compact ? 22 : 34}px;color:var(--coral-dark)` }, `🏆 ${r.winnerName} got it first!`) : null,
     r.emoji ? h('div', { class: 'row center' }, r.emoji.map(e => emojiImg(e, !compact))) : isle,

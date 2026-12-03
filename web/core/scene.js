@@ -29,8 +29,8 @@ export const XMAS = {
 };
 const ctxOfFlag = f => Object.keys(FLAGS).find(k => FLAGS[k] === f);
 
-export function islandSvg({ flag, seed = 1, waterfall = !MAGIC, trees = 3, label, deco } = {}) {
-  deco ??= MAGIC && flag ? XMAS[ctxOfFlag(flag)]?.deco : null;
+export function islandSvg({ flag, ctx, seed = 1, waterfall = !MAGIC, trees = 3, label, deco } = {}) {
+  deco ??= MAGIC && flag ? XMAS[ctx ?? ctxOfFlag(flag)]?.deco : null;
   const r = rnd(seed), id = `i${++uid}`;
   // jagged rocky underside
   const pts = [[8, 46]];

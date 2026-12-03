@@ -24,8 +24,15 @@ test('blocked words are not guessable', () => {
 test('common words are guessable', () => {
   for (const w of ['house', 'played', 'cats', 'food', 'pizza']) assert.equal(vocabIndex.has(w), true, w);
 });
-test('davini puzzles: 200, answers lowercase, 3 emoji', async () => {
+test('davini puzzles: 300, answers lowercase, 3 emoji', async () => {
   const { puzzles } = await import('../data/davini-data.js');
-  assert.equal(puzzles.length, 200);
+  assert.equal(puzzles.length, 300);
   for (const p of puzzles) { assert.equal(p.answer, p.answer.toLowerCase()); assert.equal(p.emoji.length, 3); }
+});
+test('bank 3 words carry country + flag in both games; slurs near nomad/flag are blocked', async () => {
+  const { puzzles } = await import('../data/davini-data.js');
+  const k = puzzles.find(p => p.answer === 'kangaroo');
+  assert.equal(k.country, 'Australia'); assert.equal(k.flag, '1F1E6-1F1FA');
+  assert.equal(targets.find(t => t.word === 'kangaroo').country, 'Australia');
+  for (const w of ['gypsy', 'gypsies', 'confederate']) assert.equal(vocabIndex.has(w), false, w);
 });

@@ -79,7 +79,7 @@ export function createDavini({ puzzles }) {
       const scores = Object.fromEntries(Object.keys(r.players).map(id => [id, 0]));
       if (r.winnerId) scores[r.winnerId] = scoreCorrect(Math.floor((r.solvedAt - r.startedAt) / 1000)) * (isDouble(r, r.winnerId) ? 2 : 1);
       const pz = byId.get(r.puzzleId);
-      return { scores, reveal: { answer: pz.answer, clue: pz.clue_text.toUpperCase(), emoji: pz.emoji, context: pz.context, culture_note_en: pz.culture_note_en, culture_note_th: pz.culture_note_th, winnerId: r.winnerId } };
+      return { scores, reveal: { answer: pz.answer, clue: pz.clue_text.toUpperCase(), emoji: pz.emoji, context: pz.context, culture_note_en: pz.culture_note_en, culture_note_th: pz.culture_note_th, country: pz.country, flag: pz.flag, winnerId: r.winnerId } };
     },
   };
 }

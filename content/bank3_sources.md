@@ -1,0 +1,122 @@
+# Word bank 3 — verified facts (word | country | fact | source)
+## English
+- kangaroo | Australia | kangaroo + emu on coat of arms, chosen because neither moves backward easily | https://pmc.gov.au/cca
+- koala | Australia | sleeps 18–22 h/day; name from Darug word meaning "no water" | https://www.australia.com/en-ca/things-to-do/wildlife/facts-about-koalas.html
+- reef | Australia | Great Barrier Reef, world's largest collection of coral reefs, World Heritage 1981 | https://whc.unesco.org/en/list/154/
+- sheep | New Zealand | 23.6m sheep vs 5.3m people (~4.5 per person, 2024), down from 22 in 1982 | https://www.ctvnews.ca/world/article/yes-new-zealand-still-has-more-sheep-than-people-but-humans-are-catching-up/
+- maple | Canada | maple-leaf flag first raised 15 Feb 1965 | https://www.canada.ca/en/canadian-heritage/services/flag-canada-history.html
+- harp | Ireland | harp is the emblem of the State and on all Irish coins (also passports) | https://www.gov.ie/en/department-of-the-taoiseach/publications/the-harp
+- hawker | Singapore | hawker culture UNESCO intangible heritage 16 Dec 2020 (Singapore's first) | https://www.nhb.gov.sg/what-we-do/our-work/sector-development/unesco/hawker-culture-in-singapore
+- durian | Singapore | banned on MRT trains since 1988 because of smell | https://eresources.nlb.gov.sg/infopedia/articles/SIP_871_2005-01-11.html
+- film | India | India is the world's largest film producer (1,724 feature films in 2013, Guinness); Bollywood = Hindi films from Mumbai | https://www.guinnessworldrecords.com/world-records/largest-annual-film-output
+- (REPLACED: cricket dup) cricket | India | cricket is India's most popular sport (Ormax 2024: ~612 million audience) | https://www.khelnow.com/olympics/most-followed-sports-in-india-202403
+- rainbow | South Africa | "Rainbow Nation" coined by Archbishop Desmond Tutu after the first democratic election in 1994 | https://en.wikipedia.org/wiki/Rainbow_nation
+- reggae | Jamaica | reggae on UNESCO intangible heritage list 2018 | https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398
+- runner | Jamaica | Usain Bolt 100 m world record 9.58 s, Berlin, 16 Aug 2009 | https://www.guinnessworldrecords.com/world-records/fastest-run-100-metres-(male)
+- summer | Australia | Christmas falls in summer: beach, barbecues, outdoor lunch, school holidays | https://www.sbs.com.au/language/english/en/podcast-episode/whats-christmas-like-in-australia/g427bt6vh
+- fern | New Zealand | silver fern national symbol since the 1880s; All Blacks wear it | https://www.tepapa.govt.nz/significance-silver-fern
+- rock | Australia | Uluru sacred to Anangu; climb closed permanently 26 Oct 2019 | https://parksaustralia.gov.au/uluru/discover/culture/uluru-climb
+- kiwi | New Zealand | flightless bird; NZ soldiers called "Kiwis" from WWI, name stuck for all New Zealanders | https://teara.govt.nz/en/node/7986
+- boomerang | Australia | Aboriginal hunting tool; most boomerangs do NOT come back, only some are made to return | https://www.nma.gov.au/exhibitions/symbols-australia/boomerang
+- safari | South Africa | Kruger: Sabie Game Reserve 1898, Kruger National Park 1926 (CORRECTED: earlier note said 1894 = wrong); Big Five = lion, leopard, elephant, buffalo, rhino | https://www.sanparks.org/about/history.php
+- shamrock | Ireland | three-leaf shamrock is the national emblem, worn on St Patrick's Day (17 March); legend: St Patrick used it to explain the Trinity (NOTE: legend first written 1726, historians doubt it) | https://www.britannica.com/plant/shamrock
+- (REPLACED: parade dup) parade | Ireland | St Patrick's Day parade in Dublin on 17 March; about 500,000 people watch | https://www.euronews.com/2026/03/18/dublin-st-patricks-parade-draws-500000-as-paul-mescal-leads-festivities
+- moose | Canada | largest member of the deer family, ~2 m at the shoulder; lives in every province except PEI | https://parks.canada.ca/pn-np/on/pukaskwa/nature/faune-wildlife/mammiferes-mammals/orignal-moose
+## French
+- syrup | Canada (Québec) | Canada makes >75% of world maple syrup and 90% of that comes from Québec; sap boiled in a "cabane à sucre" (sugar shack) | https://agriculture.canada.ca/en/sector/horticulture/reports/statistical-overview-canadian-maple-industry-2025
+- fries | Belgium | about 5,000 fritkots (fry shacks); fries served in a paper cone, often with mayonnaise | https://www.voanews.com/a/reu-belgium-fries-cultural-heritage/2583750.html
+- waffle | Belgium | two kinds: Brussels waffle (large, rectangular, light) and Liège waffle (smaller, round, pearl sugar) | https://focusonbelgium.be/en/node/3928
+- chocolate | Switzerland | Swiss eat about 10.6 kg of chocolate per person a year (2024), among the highest in the world | https://cbi.eu/market-information/cocoa-cocoa-products/switzerland/market-potential
+- duke | Luxembourg | the world's only Grand Duchy, headed by a Grand Duke | https://luxembourg.public.lu/en/society-and-culture/population/top-5-surprising-numbers.html
+- language | Luxembourg | three official languages: Luxembourgish, French, German; most multilingual country in Europe | https://luxembourg.public.lu/en/society-and-culture/population/top-5-surprising-numbers.html
+- baobab | Senegal | baobab tree (with a lion) on Senegal's coat of arms; often the centre of a village | https://en.wikipedia.org/wiki/Coat_of_arms_of_Senegal
+- wrestling | Senegal | laamb (Senegalese wrestling) is the national sport; top wrestlers are stars | https://www.nationalgeographic.com/culture/2019/03/modern-juggernaut-traditional-roots-senegal-wrestling
+- cocoa | Côte d'Ivoire | world's largest cocoa producer (about 38% of world cocoa) | https://statista.com/chart/amp/34325/main-cocoa-bean-producing-and-importing-countries
+- pumpkin | Haiti | soup joumou (pumpkin soup) eaten on 1 January, Haiti's Independence Day (1804); UNESCO 2021 | https://ich.unesco.org/en/RL/joumou-soup-01853
+- lemur | Madagascar | more than 100 lemur species live naturally only in Madagascar | https://lemur.duke.edu/protect
+- carnival | Canada (Québec) | Québec Winter Carnival (since 1955), mascot Bonhomme the snowman with red tuque and sash; largest winter festival in the Western Hemisphere | https://www.quebec-cite.com/en/what-to-do-quebec-city/events/quebec-winter-carnival
+- flag | Switzerland | square red flag with white cross; only Switzerland and Vatican City have square national flags | https://www.aboutswitzerland.eda.admin.ch/en/swiss-flag
+- watch | Switzerland | Swiss/French mechanical watchmaking in the Jura mountains, UNESCO intangible heritage 2020; Switzerland makes ~2% of watches but >50% of world watch value | https://www.swissinfo.ch/eng/business/swiss-watchmaking-where-things-stand/45896950
+- fondue | Switzerland | melted-cheese dish shared from one pot; promoted as the Swiss national dish by the Swiss Cheese Union in the 1930s | https://www.aboutswitzerland.eda.admin.ch/en/fondue-the-convivial-swiss-dish-par-excellence
+- mint | Morocco | sweet mint tea served to guests as a sign of hospitality; French is widely used in business and education | https://www.commisceo-global.com/resources/country-guides?start=40
+- race | Monaco | Monaco Grand Prix on city streets around the harbour, first held 14 April 1929 | https://en.wikipedia.org/wiki/Monaco_Grand_Prix
+- atom | Belgium | the Atomium in Brussels (Expo 58): 9 steel spheres = an iron crystal magnified 165 billion times | https://www.brussels.be/atomium
+- pastry | Canada (Québec) | tourtière, a meat pie in pastry, is the centre of réveillon (Christmas Eve feast after midnight Mass) | https://thecanadianencyclopedia.ca/en/article/tourtiere
+- (REPLACED: pie dup) pie | Canada (Québec) | tourtière (meat pie) is the centre of réveillon, the Christmas Eve feast after midnight Mass | https://thecanadianencyclopedia.ca/en/article/tourtiere
+- peak | Switzerland | the Matterhorn peak (4,478 m), Switzerland's most famous landmark; its shape is on Toblerone boxes | https://www.myswitzerland.com/en-us/destinations/matterhorn-symbol-for-switzerland/
+- (REPLACED: mountain dup) mountain | Switzerland | the Matterhorn (4,478 m), Switzerland's most famous landmark; its shape is on Toblerone boxes | https://www.myswitzerland.com/en-us/destinations/matterhorn-symbol-for-switzerland/
+## Russian
+- apple | Kazakhstan | wild apple Malus sieversii from the Tian Shan near Almaty is the main ancestor of modern apples; "alma" = apple in Kazakh | https://www.smithsonianmag.com/travel/saving-the-apples-ancient-ancestor-in-the-forests-of-kazakhstan-180983493/
+- rocket | Kazakhstan | Baikonur Cosmodrome: Sputnik 1 (1957) and Yuri Gagarin, first human in space (12 April 1961), launched from here | https://www.britannica.com/place/Baikonur
+- yurt | Kyrgyzstan | the tunduk (round roof opening of a yurt) is in the centre of Kyrgyzstan's flag; yurt-making on UNESCO list | https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan
+- lake | Kyrgyzstan | Issyk-Kul ("warm lake"), second-largest mountain lake in the world, rarely freezes | https://rsis.ramsar.org/ris/1231
+- hero | Kyrgyzstan | Manas, hero of the Kyrgyz epic (~500,000 lines, one of the longest poems in the world); UNESCO 2013 | https://en.wikipedia.org/wiki/Epic_of_Manas
+- hat | Kyrgyzstan | ak-kalpak, white felt hat shaped like snowy peaks; Kalpak Day 5 March; UNESCO 2019 | https://en.wikipedia.org/wiki/Ak-kalpak
+- bison | Belarus | Białowieża (Belovezhskaya Pushcha) forest on the Belarus–Poland border, home of the European bison, Europe's heaviest land animal; UNESCO | https://whc.unesco.org/en/list/33
+- potato | Belarus | draniki (potato pancakes with sour cream) is a national dish of Belarus | https://belarus.by/en/about-belarus/cuisine/draniki
+- stork | Belarus | the white stork is a well-known symbol of Belarus, nesting on roofs and poles in villages | https://en.wikipedia.org/wiki/Symbols_of_Belarus
+- capital | Kazakhstan | Astana literally means "capital city" in Kazakh (renamed 1998) | https://www.britannica.com/place/Astana
+- tulip | Kazakhstan / Central Asia | wild tulips first evolved in the Tian Shan / Pamir mountains of Central Asia, long before Dutch gardens (NOTE: study says no single country can claim it) | https://news.mongabay.com/2026/08/tracing-the-origins-of-tulips-interview-with-botanist-brett-wilson/
+- walnut | Kyrgyzstan | Arslanbob: the world's largest natural walnut forest (~11,000 ha) | https://en.wikipedia.org/wiki/Arslanbob
+- nomad | Kyrgyzstan | World Nomad Games, "Olympics" of nomadic sports, first held 2014 at Cholpon-Ata by Lake Issyk-Kul | https://en.wikipedia.org/wiki/World_Nomad_Games
+- horse | Kyrgyzstan | kok-boru ("grey wolf"): horseback team game, the main event of the World Nomad Games | https://www.euronews.com/2016/09/06/world-nomad-games-creating-cultural-connections
+- leopard | Kyrgyzstan / Kazakhstan | snow leopard declared a national symbol of Kyrgyzstan (decree Dec 2023); also on Almaty's coat of arms | https://24.kg/english/342804__Snow_leopard_officially_declared_national_symbol_of_Kyrgyzstan
+- eagle | Kazakhstan | golden steppe eagle under a sun with 32 rays on the national flag (1992) | https://www.britannica.com/topic/flag-of-Kazakhstan
+- fortress | Belarus | Mir Castle Complex, fortified castle with five towers (begun late 15th c.), UNESCO World Heritage Site since 2000 | https://whc.unesco.org/en/list/625
+- (REPLACED: castle dup) castle | Belarus | Mir Castle Complex, UNESCO World Heritage Site since 2000 | https://whc.unesco.org/en/list/625
+- felt | Kyrgyzstan | shyrdak and ala-kiyiz felt carpets warm and decorate yurts; UNESCO Urgent Safeguarding List 2012 | https://ich.unesco.org/en/USL/00693
+- lute | Kazakhstan | the dombra, a two-stringed lute; Dombra Kuy music on UNESCO list 2014; National Dombra Day (first Sunday of July) | https://ich.unesco.org/en/RL/00996
+- linen | Belarus | flax is on the state emblem; Orsha Linen Mill is Europe's largest linen maker | https://www.belarus.by/en/travel/shopping-in-belarus/what-to-buy
+## Korean
+- taco | USA (Los Angeles) | Kogi truck (2008, chef Roy Choi) put Korean BBQ in Mexican tacos and started the gourmet food-truck trend | https://www.nationalgeographic.com/magazine/article/food-trucks-urban-trends-cuisine
+- sugar | USA (Hawaii) | first Korean immigrants to the US arrived in Honolulu on 13 Jan 1903 (SS Gaelic) to work on sugar plantations | https://www.history.com/this-day-in-history/january-13/first-korean-immigrants-enter-hawaii
+- nurse | Germany | about 10,000 Korean nurses worked in West Germany (1966–1976), alongside Korean miners | https://en.wikipedia.org/wiki/Koreans_in_Germany
+- suburb | UK (New Malden) | London suburb New Malden is often called Koreatown; one of Europe's largest Korean communities | https://royal.uk/new-malden
+- award | USA (Hollywood) | Parasite (2020) was the first non-English-language film to win the Oscar for Best Picture | https://www.pbs.org/newshour/arts/parasite-becomes-first-non-english-language-film-to-win-best-picture-oscar
+- video | worldwide (YouTube) | Psy's "Gangnam Style" was the first video to pass 1 billion views (21 Dec 2012) | https://www.guinnessworldrecords.com/world-records/107048-first-video-to-receive-one-billion-views
+- speech | USA (UN, New York) | BTS, first K-pop group to speak at the UN (24 Sep 2018): "speak yourself" | https://www.unicef.org/press-releases/we-have-learned-love-ourselves-so-now-i-urge-you-speak-yourself
+- prize | Sweden (Nobel) | Han Kang, first South Korean and first Asian woman to win the Nobel Prize in Literature (2024) | https://www.japantimes.co.jp/news/2024/10/10/world/literature-nobel-han-kang
+- dictionary | UK (Oxford) | Oxford English Dictionary added 26 Korean words in Sept 2021 (e.g. mukbang, daebak, K-drama) | https://www.npr.org/2021/10/14/1046105037/oxford-english-dictionary-korean-oed
+- astronaut | Kazakhstan / ISS | Yi So-yeon, first Korean in space, launched from Baikonur on 8 April 2008 to the ISS | https://www.britannica.com/biography/Yi-Soyeon
+- snack | Vietnam | Korean Choco Pie is so loved in Vietnam it is given as a holiday gift and placed on ancestral altars | https://kisvn.vn/en/orions-choco-pie-sales-in-vietnam-surpass-korea-for-the-first-time
+- chart | USA (Billboard) | BTS "Dynamite" (2020): first all-Korean act to reach No.1 on the Billboard Hot 100 | https://www.korea.net/NewsFocus/Culture/view?articleId=189278
+- cabbage | USA (California) | California was the first US state to mark 22 November as Kimchi Day (2021) | https://www.korea.net/NewsFocus/Culture/view?articleId=202826
+- penguin | worldwide | Pororo the Little Penguin (2003) has been shown in more than 130 countries, first abroad on France's TF1 | https://welcon.kocca.kr/en/directory/content/pororo-the-little-penguin--10082
+- carrot | Russia / Central Asia | "Korean carrot salad" (morkovcha) was created by Koryo-saram (ethnic Koreans of the former USSR); almost unknown in Korea | https://www.atlasobscura.com/foods/morkovcha-soviet-korean-carrot-salad
+- (REJECTED) alphabet | Indonesia (Cia-Cia) | media said Hangul became official in 2009, but Korea Times (2012) and Omniglot say it was never official → not used
+- series | worldwide (Netflix) | Squid Game (2021) became Netflix's biggest series launch: 142 million households in 4 weeks | https://www.guinnessworldrecords.com/world-records/683386-most-viewers-for-a-netflix-original-debut
+- (REPLACED: drama dup) drama | worldwide (Netflix) | Squid Game (2021) became Netflix's biggest series launch: 142 million households in 4 weeks | https://www.guinnessworldrecords.com/world-records/683386-most-viewers-for-a-netflix-original-debut
+- class | 88 countries | King Sejong Institutes teach Korean abroad: 256 institutes in 88 countries, 216,226 students (2023) | https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=431
+- street | USA (New York) | 32nd Street in Manhattan, nicknamed "Korea Way", heart of Koreatown with Hangul signs | https://en.wikipedia.org/wiki/Koreatown,_Manhattan
+- celebration | USA (Los Angeles) | LA Korean Festival, started 1974 by Korean immigrants; largest Korean festival in the US | https://www.timeout.com/los-angeles/news/a-massive-free-korean-festival-the-largest-in-the-whole-country-is-coming-to-los-angeles-this-week-101625
+- (REPLACED: festival dup) festival | USA (Los Angeles) | LA Korean Festival, started 1974 by Korean immigrants; largest Korean festival in the US | https://www.timeout.com/los-angeles/news/a-massive-free-korean-festival-the-largest-in-the-whole-country-is-coming-to-los-angeles-this-week-101625
+- supermarket | USA (New York) | H Mart started in 1982 as a small shop in Queens (Han Ah Reum = "an armful"); now the largest Asian supermarket chain in the US | https://en.wikipedia.org/wiki/H_Mart
+## Chinese
+- campaign | Singapore | Speak Mandarin Campaign launched 7 Sep 1979 by Lee Kuan Yew: "speak more Mandarin, less dialect" (NOTE: critics say it made dialects fade) | https://www.languagecouncils.sg/mandarin/en/about
+- orchid | Singapore | Vanda Miss Joaquim, a hybrid orchid, national flower since 15 April 1981; only hybrid national flower | https://www.nhb.gov.sg/what-we-do/our-work/community-engagement/education/resources/national-symbols/national-flower
+- ferry | Hong Kong | green-and-white Star Ferry has crossed Victoria Harbour since 1888 (company traces origins to 1880) | https://starferry.com.hk/en/theCompany
+- tram | Hong Kong | "ding ding" trams run on Hong Kong Island since 1904; world's largest double-decker tram fleet in service | https://td.gov.hk/en/transport_in_hong_kong/public_transport/tram/index.html
+- tart | Macau | Macau-style egg tart created in 1989 by Andrew Stow (Lord Stow's Bakery, Coloane), based on Portuguese pastel de nata | https://www.scmp.com/lifestyle/food-drink/article/2172251/macaus-portuguese-egg-tarts-how-british-pharmacist-launched
+- ruins | Macau | Ruins of St Paul's (church built 1602–1640; only the façade survived an 1835 fire), part of UNESCO Historic Centre of Macao 2005 | https://www.gcs.gov.mo/detail/en/M25HLmkPGB
+- cookie | USA (California) | fortune cookies served in Chinese restaurants are not from China; they most likely came from Japanese immigrants in California | https://www.history.com/articles/fortune-cookies-invented-chinese-japanese
+- crab | Singapore | chilli crab created mid-1950s by Cher Yam Tian, sold from a pushcart; called a national dish (NOTE: Malaysia also claims it) | https://www.roots.gov.sg/en/ich-landing/ich/chilli-crab
+- gold | Thailand (Bangkok) | Yaowarat, Bangkok's Chinatown, is the "Golden Road" with 130+ gold shops | https://www.arcofmemory.arts.chula.ac.th/?p=846
+- vegetarian | Thailand (Phuket) | Phuket Vegetarian Festival (Nine Emperor Gods), 9th Chinese lunar month, from Hokkien tin-mining community ~200 years ago | https://www.tourismthailand.org/Articles/vegetarian-festival-en
+- (REJECTED) gate | USA (San Francisco) | Dragon Gate materials were donated by Taiwan (ROC) in 1969/70 → sensitive, not used
+- typhoon | Hong Kong | Hong Kong Observatory typhoon signals (1, 3, 8, 9, 10); since 1973 "No. 8" means gale or storm winds – schools and offices close | https://www.hko.gov.hk/en/informtc/tcsignal_history.htm
+- (REPLACED: opera dup) opera | Hong Kong / Macau / Guangdong | Cantonese opera (Yueju) on UNESCO list 2009, joint nomination; Hong Kong's first world intangible heritage item; bond for Cantonese speakers abroad | https://ich.unesco.org/en/RL/cantonese-opera-00203
+- pineapple | Hong Kong | "pineapple bun" (bo lo bao) has no pineapple – the crust only looks like one; listed as HK intangible heritage 2014 | https://www.sbs.com.au/food/article/the-sweet-buns-hong-kong-cant-live-without/4adhm5h1r
+- coffee | Singapore / Malaysia | kopitiam = kopi (Malay "coffee") + tiam (Hokkien "shop"); Hainanese coffee shops popularised kopi breakfast 1920s–50s | https://www.roots.gov.sg/en/ich-landing/ich/traditional-breakfast-of-kaya-and-kopi
+- coconut | Singapore | kaya = coconut-milk and egg jam spread on toast by Hainanese cooks (Ya Kun since 1944) | https://www.roots.gov.sg/en/ich-landing/ich/traditional-breakfast-of-kaya-and-kopi
+- (REPLACED: toast dup) toast | Singapore | kaya toast: Malay coconut-egg jam on toast by Hainanese cooks who learned in British kitchens (Ya Kun since 1944) | https://www.visitsingapore.com/dining-drinks-singapore/local-dishes/kaya-toast/
+- (DROPPED: chicken dup) chicken | Singapore (also Thailand) | Hainanese chicken rice, from Hainan's Wenchang chicken, now a Singapore national dish; in Thailand = khao man kai | https://www.roots.gov.sg/en/ich-landing/ich/chicken-rice
+- actor | USA / Hong Kong | Bruce Lee, born in San Francisco's Chinatown (1940) to a Cantonese opera singer, raised in Hong Kong; made martial-arts films famous worldwide | https://www.britannica.com/biography/Bruce-Lee
+- pole | Malaysia | high-pole lion dance, lions jump between tall poles; invented in Malaysia in the 1990s (Siow Ho Phiew) | https://www.aljazeera.com/news/2023/1/24/malaysian-lion-dancers-bring-new-spirit-to-ancient-tradition
+- (REPLACED: lion dup) lion | Malaysia | high-pole lion dance was invented in Malaysia (Siow Ho Phiew, 1990s); Genting World Lion Dance Championship since 1994 | https://www.aljazeera.com/news/2023/1/24/malaysian-lion-dancers-bring-new-spirit-to-ancient-tradition
+- pagoda | Malaysia (Penang) | Kek Lok Si, largest Buddhist temple in Malaysia (1893), with a 7-storey pagoda of 10,000 Buddhas | https://en.wikipedia.org/wiki/Kek_Lok_Si
+- (REPLACED: temple dup) temple | Malaysia (Penang) | Kek Lok Si, the largest Buddhist temple in Malaysia (founded 1893) | https://en.wikipedia.org/wiki/Kek_Lok_Si
+- skyscraper | Hong Kong | Hong Kong has the most skyscrapers (150 m+) of any city: 669 (CTBUH, Jan 2025) | https://www.guinnessworldrecords.com/world-records/505189-city-with-the-most-buildings-150-m-or-taller
+- jetty | Malaysia (Penang) | Clan Jetties: wooden houses on stilts over the sea, each jetty home to one Chinese clan; part of UNESCO George Town 2008 | https://en.wikipedia.org/wiki/Clan_Jetties
+- dialect | Malaysia (Penang) | Penang Hokkien, once the street lingua franca, mixes Hokkien with Malay and English loanwords; now threatened by Mandarin | https://en.wikipedia.org/wiki/Penang_Hokkien
+- (REPLACED: envelope dup) envelope | Singapore | hong bao / ang pow red packets with crisp new notes at Chinese New Year; MAS now urges reused notes or e-hongbao (~100 million new notes a year) | https://www.sg101.gov.sg/resources/archives/nostalgia-gifting-of-red-packets-in-singapore/
+  NOTE koala: name meaning confirmed by NSW Government (environment.nsw.gov.au); "koalas never drink" is a myth – Univ. of Sydney study found they lick wet trunks (sciencealert.com/koalas-lick-trees-to-drink-water-scientists-reveal-for-first-time)

@@ -130,7 +130,7 @@ export function createContexto({ vocabIndex, targets, getRanks, meta = {} }) {
         scores[id] = p.solvedAt != null ? scoreCorrect(Math.floor((p.solvedAt - r.startedAt) / 1000)) * (isDouble(r, id) ? 2 : 1) : scoreTimeout(p.best);
       }
       const t = byId.get(r.targetId);
-      return { scores, reveal: { winnerId: r.winnerId ?? null, answer: t.word, context: t.context, culture_note_en: t.culture_note_en, culture_note_th: t.culture_note_th } };
+      return { scores, reveal: { winnerId: r.winnerId ?? null, answer: t.word, context: t.context, culture_note_en: t.culture_note_en, culture_note_th: t.culture_note_th, country: t.country, flag: t.flag } };
     },
   };
 }

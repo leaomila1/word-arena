@@ -9536,7 +9536,6 @@ chronicle
 cinnamon
 comprehend
 compulsory
-confederate
 contaminated
 contamination
 contests
@@ -11628,7 +11627,6 @@ gangster
 garner
 giveaway
 graphs
-gypsy
 harassed
 heater
 hesitation
@@ -19683,7 +19681,6 @@ gleaming
 grille
 gullible
 gust
-gypsies
 happenings
 haw
 hearth
@@ -19998,6 +19995,9 @@ persuading
 piety
 placenta
 planters
+playgrounds
+pleasurable
+plough
 scone
 theatre
 baguette
@@ -20032,3 +20032,20 @@ rugby
 omelette
 beetroot
 chilli
+koala
+hawker
+durian
+reggae
+boomerang
+shamrock
+baobab
+lemur
+fondue
+yurt
+stork
+nomad
+lute
+taco
+cookie
+pagoda
+jetty
