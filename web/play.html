@@ -12,7 +12,8 @@
       <p class="head center" style="display:flex;font-size:22px;margin:0">Game <span id="code" style="margin-left:.3em;color:var(--violet-dark)"></span></p>
       <form id="nameForm" class="stack">
         <div><label for="name">Your nickname</label><input id="name" type="text" maxlength="16" autocomplete="off" required placeholder="e.g. Mint"></div>
-        <button class="btn btn--go btn--big" type="submit" style="width:100%">Let's fly! 🐦</button>
+        <fieldset class="avatar-pick"><legend>Pick your character</legend><div id="avatarGrid" class="avatar-grid"></div></fieldset>
+        <button class="btn btn--go btn--big" type="submit" style="width:100%">Let's go! 🚀</button>
       </form>
       <p id="msg" class="msg msg--err" role="alert"></p>
     </div>

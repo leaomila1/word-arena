@@ -1,7 +1,8 @@
 // Suspense effects shared by every game and both screens: 3-2-1 countdown, last-30-seconds tension,
 // big final countdown, banners, drumroll before the reveal, and phone vibration.
 import { h } from './dom.js';
-import { sfx } from './sfx.js';
+import { sfx, podiumMusic } from './sfx.js';
+import { confetti } from './scene.js';
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const vibrate = p => { try { navigator.vibrate?.(p); } catch {} }; // Android only; iPhone ignores it
@@ -52,6 +53,25 @@ export function pauseOverlay(on) {
   calm();
   const o = overlay('fx-pause');
   o.append(h('div', { class: 'card stack center' }, h('span', { class: 'fx-pause-icon' }, '⏸'), h('b', {}, 'Paused'), h('small', {}, 'Wait for your teacher')));
+}
+
+// 🏆 End game podium. Host gets {players}, a phone gets {top, rank, score, total}.
+export function podiumView(m, { onClose } = {}) {
+  document.querySelector('.final-podium')?.remove();
+  const top = m.players ?? m.top, img = (a, s) => h('img', { src: `vendor/openmoji/${a || '1F427'}.svg`, alt: '', width: s, height: s });
+  const step = (p, place) => p ? h('div', { class: `step step--${place}` },
+    h('div', { class: 'who' }, img(p.avatar, place === 1 ? 150 : 110), h('b', {}, p.name), h('span', {}, `${p.score} pts`)),
+    h('div', { class: 'block' }, ['', '🥇', '🥈', '🥉'][place], h('em', {}, String(place)))) : h('div', { class: 'step' });
+  const close = () => { o.remove(); onClose?.(); };
+  const o = h('div', { class: 'final-podium', role: 'dialog', 'aria-label': 'Final results' },
+    h('h1', {}, '🏆 Final Results'),
+    h('div', { class: 'stand' }, step(top[1], 2), step(top[0], 1), step(top[2], 3)),
+    m.rank ? h('p', { class: 'you' }, `You placed #${m.rank} of ${m.total} · ${m.score} pts`) : null,
+    m.players?.length > 3 ? h('ol', { class: 'rest', start: 4 }, m.players.slice(3, 12).map(p => h('li', {}, img(p.avatar, 28), ` ${p.name} · ${p.score}`))) : null,
+    h('button', { class: 'btn btn--ghost', onclick: close }, m.rank ? 'Close' : 'Back to lobby'));
+  document.body.append(o);
+  if (!m.rank) { podiumMusic(); [0, 1200, 2600].forEach(t => setTimeout(() => o.isConnected && confetti(140), t)); }
+  else { sfx.fanfare(); confetti(80); vibrate([100, 60, 200]); }
 }
 
 // "And the answer is…" with a drumroll, then resolves so the caller can show the reveal.

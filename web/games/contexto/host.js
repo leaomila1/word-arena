@@ -4,11 +4,10 @@ import { islandSvg, confetti } from '../../core/scene.js';
 import { sfx, guessSound } from '../../core/sfx.js';
 import { banner } from '../../core/fx.js';
 import { renderHints } from '../shared.js';
+import { avatarImg } from '../../core/avatars.js';
 export const renderReveal = revealCard;
 
-// Big screen: race track (birds) + live feed of every guess (name, word, rank) + closest words of the whole room.
-const COLORS = ['#FF6B6B', '#FFC83D', '#4CC9F0', '#8B5CF6', '#FF8FC7', '#5BBF4A', '#FF8A5B', '#3AB0A0'];
-const bird = c => `<svg viewBox="0 0 40 32" aria-hidden="true"><ellipse cx="18" cy="18" rx="14" ry="11" fill="${c}"/><circle cx="28" cy="12" r="8" fill="${c}"/><circle cx="31" cy="10" r="2.2" fill="#2B2350"/><path d="M35 13 l6 2 -6 2z" fill="#FFB020"/><path d="M8 16 q8 -14 16 0" fill="#fff" opacity=".55"/></svg>`;
+// Big screen: race track (students' characters) + live feed of every guess (name, word, rank) + closest words of the whole room.
 const ORDER = { gold: 0, green: 1, orange: 2, red: 3 };
 const ITEM_ICON = { letter: '🔤', nexthint: '⏩', near: '🎯', double: '✖️2' };
 
@@ -31,10 +30,10 @@ export function mount(root, _net, m, ctx = { nameOf: () => '?' }) {
   let lastSeq = 0, solvedBefore = 0, first = true, bestRoom = Infinity, hintSeen = 0, lastHot = 0;
   function update(view) {
     const ps = view.players, solved = ps.filter(p => p.solved).length;
-    stats.replaceChildren(h('span', {}, `🐦 ${ps.length} flying`), h('span', {}, `🏝️ ${solved} found it!`));
+    stats.replaceChildren(h('span', {}, `🏃 ${ps.length} racing`), h('span', {}, `🏝️ ${solved} found it!`));
     ps.forEach((p, i) => {
       let el = birds.get(p.id);
-      if (!el) { el = h('div', { class: 'bird', title: ctx.nameOf(p.id) }); el.innerHTML = bird(COLORS[i % COLORS.length]); flock.append(el); birds.set(p.id, el); }
+      if (!el) { el = h('div', { class: 'bird', title: ctx.nameOf(p.id) }, avatarImg(ctx.avatarOf(p.id), 40)); flock.append(el); birds.set(p.id, el); }
       const x = p.bestRank == null ? 0 : p.solved ? 1 : 1 - Math.log(Math.min(p.bestRank, TOP + 1)) / Math.log(TOP + 1);
       el.style.left = `${(8 + x * 76).toFixed(1)}%`;
       el.style.top = `${p.solved ? 70 + (i * 23) % 140 : 20 + (i * 37) % 360}px`;

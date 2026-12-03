@@ -21,7 +21,7 @@ export class Room extends DurableObject {
   socketsOf(playerId) { return this.ctx.getWebSockets().filter(ws => ws.deserializeAttachment()?.playerId === playerId); }
   toHosts(msg) { for (const ws of this.sockets('host')) this.send(ws, msg); }
   toPlayers(msg) { for (const ws of this.sockets('player')) this.send(ws, msg); }
-  lobbyMsg() { return { type: 'lobby', players: Object.values(this.s.players).map(({ id, name, score }) => ({ id, name, score })) }; }
+  lobbyMsg() { return { type: 'lobby', players: Object.values(this.s.players).map(({ id, name, score, avatar }) => ({ id, name, score, avatar })) }; }
   currentHints() {
     const g = games[this.s.gameId], r = this.s.round;
     return g?.hints && r ? g.hints(r, r.hintShown ?? 0) : [];
@@ -74,16 +74,16 @@ export class Room extends DurableObject {
       case 'join': {
         if (me.role === 'host') return this.send(ws, { type: 'error', code: 'ALREADY_JOINED' });
         if (me.role === 'player' && this.s.tokens[msg.token] !== me.playerId) return this.send(ws, { type: 'error', code: 'ALREADY_JOINED' });
-        const r = join(this.s, msg.name, msg.token);
+        const r = join(this.s, msg.name, msg.token, msg.avatar);
         if (r.code === 'KICKED') { this.send(ws, { type: 'closed', reason: 'KICKED' }); return ws.close(1000, 'kicked'); }
         if (!r.ok) return this.send(ws, { type: 'error', code: r.code });
         ws.serializeAttachment({ role: 'player', playerId: r.playerId });
         const p = this.s.players[r.playerId];
-        this.send(ws, { type: 'joined', playerId: r.playerId, token: r.token, name: p.name, phase: this.s.phase, spectator: p.spectator });
+        this.send(ws, { type: 'joined', playerId: r.playerId, token: r.token, name: p.name, phase: this.s.phase, spectator: p.spectator, theme: this.s.theme ?? 'sky', avatar: p.avatar });
         if (this.s.phase === 'round' && !p.spectator) {
           this.send(ws, { ...this.roundMsg(), view: games[this.s.gameId].playerView(this.s.round, r.playerId) });
         }
-        if (!r.reconnected) { await this.save(); this.toHosts(this.lobbyMsg()); }
+        if (!r.reconnected || r.changed) { await this.save(); this.toHosts(this.lobbyMsg()); }
         return;
       }
       case 'guess': {
@@ -133,6 +133,21 @@ export class Room extends DurableObject {
         for (const pws of this.socketsOf(msg.playerId)) { this.send(pws, { type: 'closed', reason: 'KICKED' }); pws.close(1000, 'kicked'); }
         await this.save();
         this.toHosts(this.lobbyMsg());
+        return;
+      }
+      case 'theme': { // host's theme; phones follow it
+        this.s.theme = msg.theme === 'magic' ? 'magic' : 'sky';
+        await this.save();
+        return this.toPlayers({ type: 'theme', theme: this.s.theme });
+      }
+      case 'final': { // 🏆 End game: podium from total scores (room stays open)
+        if (this.s.phase === 'round') return;
+        const list = Object.values(this.s.players).sort((a, b) => b.score - a.score).map(({ id, name, score, avatar }) => ({ id, name, score, avatar }));
+        this.toHosts({ type: 'podium', players: list });
+        for (const ws of this.sockets('player')) {
+          const id = ws.deserializeAttachment()?.playerId, rank = list.findIndex(p => p.id === id);
+          if (rank >= 0) this.send(ws, { type: 'podium', top: list.slice(0, 3), rank: rank + 1, score: list[rank].score, total: list.length });
+        }
         return;
       }
       case 'pause': {

@@ -4,7 +4,9 @@ import { renderTimer } from './core/timer.js';
 import { h, $, show, CONTEXTS, ERRORS, CLOSED } from './core/dom.js';
 import { mountSky, confetti, FLAGS } from './core/scene.js';
 import { sfx, unlockAudio, startMusic, stopMusic, muteButton, startGameMusic, setGameMusicFast, stopGameMusic } from './core/sfx.js';
-import { countdown, tension, calm, banner, drumroll, pauseOverlay } from './core/fx.js';
+import { countdown, tension, calm, banner, drumroll, pauseOverlay, podiumView } from './core/fx.js';
+import { THEME } from './core/scene.js';
+import { avatarImg } from './core/avatars.js';
 import { hintChip } from './games/shared.js';
 const ROUND_MS = 180_000;
 
@@ -42,7 +44,8 @@ function init() {
   let game = null, stopTimer = null, seq = 0, lastCount = 0;
   const names = new Map();
   let roster = [], paused = false, endsAt = 0;
-  const ctx = { nameOf: id => names.get(id) ?? '?' };
+  const avatars = new Map();
+  const ctx = { nameOf: id => names.get(id) ?? '?', avatarOf: id => avatars.get(id) };
   const flash = text => { const m = $('#msg'); m.textContent = text; m.hidden = false; setTimeout(() => (m.hidden = true), 3500); };
   const goLobby = () => { clearTimeout(autoScores); document.querySelector('.scoreboard')?.remove(); calm(); pauseOverlay(false); show('lobby'); startMusic(); };
 
@@ -76,21 +79,25 @@ function init() {
     const box = h('div', { class: 'scoreboard', role: 'dialog', 'aria-label': 'Scoreboard', onclick: e => e.target === box && box.remove() },
       h('div', { class: 'card' },
         h('div', { class: 'row', style: 'justify-content:space-between' }, h('h2', { style: 'margin:0;font-size:44px' }, '🏆 Scoreboard'), h('button', { class: 'btn btn--ghost', onclick: () => box.remove() }, 'Close ✕')),
-        list.length ? h('ol', {}, list.map((p, i) => h('li', { style: `animation-delay:${Math.min(i, 20) * 60}ms` }, h('span', {}, `${MEDAL[i] ?? `${i + 1}.`} ${p.name}`), h('span', { class: 'row', style: 'gap:10px' }, extra(p, i), h('b', {}, p.score)))))
+        list.length ? h('ol', {}, list.map((p, i) => h('li', { style: `animation-delay:${Math.min(i, 20) * 60}ms` }, h('span', { class: 'row', style: 'gap:8px' }, `${MEDAL[i] ?? `${i + 1}.`}`, avatarImg(p.avatar, 30), p.name), h('span', { class: 'row', style: 'gap:10px' }, extra(p, i), h('b', {}, p.score)))))
           : h('p', { class: 'muted' }, 'No players yet.'),
         opts.round ? h('div', { class: 'row' }, h('button', { class: 'btn btn--go', onclick: () => { box.remove(); start(); } }, 'Next round ▶'), h('button', { class: 'btn btn--ghost', onclick: () => { box.remove(); $('#toLobby').click(); } }, 'Change game')) : null));
     document.body.append(box); sfx.fanfare();
   };
   document.querySelectorAll('.js-scores').forEach(b => (b.onclick = () => showScores({ round: !$('[data-view=reveal]').hidden })));
-  net.on('hosted', m => { if (m.phase === 'lobby') goLobby(); });
+  net.on('hosted', m => { net.send({ type: 'theme', theme: THEME }); if (m.phase === 'lobby') goLobby(); });
+  $('#themeBtn').textContent = THEME === 'magic' ? '☀️ Sky theme' : '❄️ Magic theme';
+  $('#themeBtn').onclick = () => { try { localStorage.setItem('wa:theme', THEME === 'magic' ? 'sky' : 'magic'); } catch {} const u = new URL(location.href); u.searchParams.delete('theme'); location.replace(u); };
+  document.querySelectorAll('.js-final').forEach(b => (b.onclick = () => confirm('End the game and show the podium?') && net.send({ type: 'final' })));
+  net.on('podium', m => { clearTimeout(autoScores); document.querySelector('.scoreboard')?.remove(); calm(); podiumView(m, { onClose: () => { stopMusic(); goLobby(); } }); });
   net.on('lobby', m => {
     $('#count').textContent = m.players.length;
     $('#empty').hidden = m.players.length > 0;
     if (m.players.length > lastCount) sfx.pop();
     lastCount = m.players.length;
-    for (const p of m.players) names.set(p.id, p.name);
+    for (const p of m.players) { names.set(p.id, p.name); avatars.set(p.id, p.avatar); }
     roster = m.players;
-    $('#players').replaceChildren(...m.players.map(p => h('span', { class: 'chip' }, p.name,
+    $('#players').replaceChildren(...m.players.map(p => h('span', { class: 'chip' }, avatarImg(p.avatar, 30), p.name,
       h('button', { 'aria-label': `Remove ${p.name}`, title: 'Remove', onclick: () => confirm(`Remove ${p.name}?`) && net.send({ type: 'kick', playerId: p.id }) }, '✕'))));
   });
   net.on('round', async m => {

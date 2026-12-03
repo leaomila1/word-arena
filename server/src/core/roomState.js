@@ -12,9 +12,15 @@ export function createRoom(code, hostToken) {
 
 const nameKey = n => n.trim().toLowerCase();
 
-export function join(state, name, token) {
+import { validAvatar } from './avatars.js';
+
+export function join(state, name, token, avatar) {
   const known = token && state.tokens[token];
-  if (known && state.players[known]) return { ok: true, playerId: known, token, reconnected: true };
+  if (known && state.players[known]) {
+    const p = state.players[known], changed = !!avatar && validAvatar(avatar) === avatar && p.avatar !== avatar;
+    if (changed) p.avatar = avatar; // same character slot in the new theme's set
+    return { ok: true, playerId: known, token, reconnected: true, changed };
+  }
   if (token && (state.kickedTokens ?? []).includes(token)) return { ok: false, code: 'KICKED' };
 
   const v = validateName(name);
@@ -24,7 +30,7 @@ export function join(state, name, token) {
   if (players.some(p => nameKey(p.name) === nameKey(v.name)) || (state.kickedNames ?? []).includes(nameKey(v.name))) return { ok: false, code: 'NAME_TAKEN' };
 
   const playerId = newId(), tok = newId();
-  state.players[playerId] = { id: playerId, name: v.name, score: 0, spectator: false }; // late joiners play the current round straight away
+  state.players[playerId] = { id: playerId, name: v.name, score: 0, spectator: false, avatar: validAvatar(avatar) }; // late joiners play the current round straight away
   state.tokens[tok] = playerId;
   return { ok: true, playerId, token: tok };
 }

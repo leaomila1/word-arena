@@ -88,3 +88,19 @@ test('endRound_adds_scores_and_leaderboard_sorted', () => {
   assert.equal(s.phase, 'reveal');
   assert.deepEqual(leaderboard(s, 5).map(p => p.name), ['b', 'a']);
 });
+
+import { validAvatar } from '../src/core/avatars.js';
+test('join stores a valid avatar and replaces unknown ones', () => {
+  const s = createRoom('123456', 'h');
+  const a = join(s, 'Ann', null, '1F98C'), b = join(s, 'Bo', null, '<img src=x>');
+  assert.equal(s.players[a.playerId].avatar, '1F98C');
+  assert.equal(s.players[b.playerId].avatar, validAvatar('nope'));
+});
+
+test('reconnect can change the avatar (theme switch)', () => {
+  const s = createRoom('123456', 'h');
+  const a = join(s, 'Ann', null, '1F436');
+  const r = join(s, 'x', a.token, '1F98C');
+  assert.equal(r.reconnected, true); assert.equal(r.changed, true);
+  assert.equal(s.players[a.playerId].avatar, '1F98C');
+});
