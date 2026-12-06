@@ -291,3 +291,62 @@ body.theme-magic .avatar-opt:has(input:checked) { border-color: #1F3A6E; box-sha
 .final-podium .block { font-size: clamp(22px, 3.5vw, 48px); }
 .final-podium .block em { font-size: clamp(36px, 6vw, 92px); }
 .final-podium .step--3 .block { height: clamp(120px, 19vh, 200px); }
+
+/* ── Christmas Fan Quiz (fanpan.html) ── */
+.fp-rounds { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+.fp-round h2 { font-size: 32px; }
+.fp-picks { display: flex; flex-wrap: wrap; gap: 10px; }
+.fp-picks .btn { padding: 8px 18px; }
+.fp-flag { width: 1.5em; height: 1.5em; vertical-align: middle; }
+.fp-done { opacity: .6; }
+.fp-board { display: grid; grid-template-columns: repeat(5, 1fr); gap: 22px 18px; }
+.fp-bill { all: unset; cursor: pointer; display: flex; flex-direction: column; align-items: center; perspective: 900px; }
+.fp-bill:focus-visible .fp-bill-panel { outline: 4px solid var(--sea); outline-offset: 4px; }
+.fp-bill-panel { position: relative; width: 100%; aspect-ratio: 16/10; transform-style: preserve-3d; transition: transform .7s cubic-bezier(.4,1.4,.5,1); }
+.fp-bill.flip .fp-bill-panel { transform: rotateY(180deg); }
+.fp-bill-front, .fp-bill-back { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 14px; backface-visibility: hidden;
+  border: 6px solid #3B2F5E; box-shadow: 0 0 0 4px #FFC83D, 0 10px 24px rgba(0,0,0,.25); }
+.fp-bill-front { background: linear-gradient(160deg, #FFFDF5, #FFE9A8); grid-template-rows: 1fr auto; padding: 10px; }
+.fp-bill-front b { font: 800 clamp(28px, 3.5vw, 54px)/1 var(--font-head); color: var(--violet-dark); }
+.fp-bill-flag { width: 46%; max-height: 64%; }
+.fp-bill-back { background: var(--coral); color: #fff; font: 800 clamp(48px, 6vw, 90px)/1 var(--font-head); transform: rotateY(180deg); }
+.fp-bill-legs { width: 56%; height: 34px; background: linear-gradient(90deg, #6E4532 0 12%, transparent 12% 88%, #6E4532 88%); }
+.fp-bill--done { opacity: .35; filter: grayscale(.7); }
+.fp-bill:hover:not(.fp-bill--done) .fp-bill-panel { transform: translateY(-6px); }
+.fp-stage { min-height: 56vh; justify-content: center; gap: 18px; }
+.fp-q { font: 700 clamp(28px, 3.6vw, 56px)/1.25 var(--font-head); margin: 0; max-width: 1400px; color: var(--ink); }
+.fp-q-th { font-size: clamp(20px, 2.4vw, 36px); margin: 0; color: #5A4E86; max-width: 1400px; }
+.fp-sign { background: linear-gradient(160deg, #FFFDF5, #FFE9A8); border: 8px solid #3B2F5E; box-shadow: 0 0 0 6px #FFC83D; border-radius: 18px; padding: 40px 48px; display: grid; gap: 18px; animation: fx-drop-in .5s cubic-bezier(.2,1.4,.4,1) both; }
+.fp-jig { position: relative; width: min(100%, 980px); aspect-ratio: 16/10; border-radius: 16px; overflow: hidden; background: #2B2350; }
+.fp-jig .fp-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.fp-tiles { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(4, 1fr); }
+.fp-tile { display: grid; place-items: center; font: 800 clamp(20px, 2.4vw, 40px)/1 var(--font-head); color: rgba(255,255,255,.85);
+  background: hsl(calc(250 + var(--d) * 14) 55% calc(42% + var(--d) * 2%)); border: 2px solid rgba(255,255,255,.35); transition: transform .5s, opacity .5s; }
+.fp-tile.gone { transform: scale(.2) rotate(25deg); opacity: 0; }
+.fp-clues { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; width: min(100%, 1200px); }
+.fp-clue { display: flex; gap: 16px; align-items: center; padding: 14px 20px; border-radius: 16px; background: #3B2F5E; color: #3B2F5E; text-align: left; min-height: 72px; transition: background .4s, color .4s; }
+.fp-clue-n { flex: none; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: #FFC83D; color: #3B2F5E; font: 800 28px/1 var(--font-head); }
+.fp-clue-t { display: grid; gap: 2px; } .fp-clue-t b { font: 700 clamp(22px, 2.4vw, 36px)/1.2 var(--font-head); } .fp-clue-t small { font-size: clamp(16px, 1.6vw, 24px); }
+.fp-clue.open { background: #fff; color: var(--ink); animation: fx-drop-in .45s cubic-bezier(.2,1.4,.4,1) both; }
+.fp-clue.open small { color: #5A4E86; }
+.fp-flash { position: relative; width: min(100%, 980px); aspect-ratio: 16/10; border-radius: 16px; overflow: hidden; background: #2B2350; display: grid; place-items: center; }
+.fp-flash-cover { font-size: 120px; opacity: .5; }
+.fp-flash.on .fp-flash-cover { display: none; }
+.fp-flash .fp-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation: fx-zoom-in .4s ease-out both; }
+@keyframes fx-zoom-in { from { transform: scale(1.3); opacity: 0 } to { transform: scale(1); opacity: 1 } }
+.fp-credit { text-align: center; font-size: 15px; margin: 0; }
+.fp-answer { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.fp-answer-en { font-size: clamp(40px, 6vw, 96px); text-align: center; }
+.fp-answer-th { font-size: clamp(24px, 3vw, 44px); margin: 0; color: var(--coral-dark); }
+.fp-fig { margin: 0; } .fp-fig .fp-photo { max-width: min(100%, 760px); max-height: 42vh; border-radius: 14px; }
+.fp-fig figcaption { font-size: 15px; margin-top: 6px; }
+.fp-note { font-size: clamp(20px, 2vw, 30px); max-width: 1200px; margin: 0; }
+@media (max-width: 900px) { .fp-board { grid-template-columns: repeat(2, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .fp-bill-panel, .fp-tile, .fp-clue { transition: none; } .fp-sign, .fp-clue.open, .fp-flash .fp-photo { animation: none; } }
+.fp-stage { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 20px; }
+.fp-jig, .fp-flash { width: auto; height: min(50vh, 560px); max-width: 100%; }
+.fp-stage .fp-jig ~ .fp-q, .fp-stage .fp-flash ~ .fp-q, .fp-stage .fp-clues ~ .fp-q { font-size: clamp(24px, 2.6vw, 42px); }
+.fp-stage .fp-jig ~ .fp-q-th, .fp-stage .fp-flash ~ .fp-q-th, .fp-stage .fp-clues ~ .fp-q-th { font-size: clamp(18px, 1.8vw, 28px); }
+.fp-clue { min-height: 60px; padding: 10px 18px; }
+.fp-photo-err { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: 22px; padding: 20px; margin: 0; }
+.fp-play-top .timer { font-size: clamp(28px, 3.6vw, 60px); }
