@@ -4,31 +4,41 @@
 <title>Christmas Fan Quiz · Word Arena</title><link rel="stylesheet" href="styles.css"></head>
 <body class="fp">
 <div class="brand-tag" aria-hidden="true">🎁 Unwrap the Magic<span class="long">&nbsp;· Christmas Festival 2026</span></div>
-<main class="wrap wrap--wide stack">
-  <section data-view="menu" class="stack">
-    <div class="card row" style="justify-content:space-between">
-      <div><h1 class="logo logo--ink" style="font-size:52px;text-align:left;margin:0">Christmas <span>Fan Quiz</span></h1>
-        <p class="head" style="margin:0;font-size:22px" lang="th">แฟนพันธุ์แท้คริสต์มาสและปีใหม่ 5 ภาษา · ครูกดเล่นบนจอ นักเรียนตอบปากเปล่า</p></div>
-      <span class="row"><button id="themeBtn" class="btn btn--ghost"></button><button id="reset" class="btn btn--ghost">↺ Reset</button><a class="btn btn--ghost" href="index.html">← Word Arena</a></span>
+<main class="wrap wrap--wide stack fp-main">
+  <section data-view="start" class="stack center fp-start">
+    <div id="startFaces" class="fp-faces" aria-hidden="true"></div>
+    <h1 class="logo">Christmas <span>Fan Quiz</span></h1>
+    <p class="tagline" lang="th">แฟนพันธุ์แท้คริสต์มาสและปีใหม่ · 5 ภาษา 5 วัฒนธรรม</p>
+    <div class="card stack fp-how">
+      <p class="fp-how-lead">Pick a billboard. Behind it is a surprise challenge — answer out loud in 3 minutes!<br>
+        <span lang="th">เลือกป้าย หลังป้ายมีโจทย์เซอร์ไพรส์ ตอบให้ได้ภายใน 3 นาที</span></p>
+      <div class="fp-kinds">
+        <div class="fp-kind"><b>❓ Question</b><span lang="th">คำถามปริศนา</span></div>
+        <div class="fp-kind"><b>🧩 Jigsaw</b><span lang="th">รูปค่อย ๆ เปิดทีละชิ้น</span></div>
+        <div class="fp-kind"><b>🔎 Five Clues</b><span lang="th">คำใบ้เปิดทีละป้าย</span></div>
+        <div class="fp-kind"><b>⚡ Flash Photo</b><span lang="th">รูปโผล่แค่ 3 วินาที</span></div>
+      </div>
+      <div class="row center"><button id="newGame" class="btn btn--go btn--big">▶ New game</button><button id="resume" class="btn btn--sun btn--big" hidden></button></div>
     </div>
-    <div id="rounds" class="fp-rounds"></div>
+    <div class="row center"><button id="themeBtn" class="btn btn--ghost"></button><a class="btn btn--ghost" href="index.html">← Word Arena</a></div>
   </section>
 
   <section data-view="board" class="stack" hidden>
-    <div class="card row" style="justify-content:space-between"><h2 style="margin:0;font-size:36px">🪧 Billboards <small class="muted" lang="th">· เลือกป้าย</small></h2><button class="btn btn--ghost js-menu">← Menu</button></div>
+    <div class="card topbar fp-boardbar"><h2 style="margin:0">🎄 Pick a billboard <small class="muted" lang="th">· เลือกป้าย</small></h2>
+      <span class="row"><b id="left" class="fp-left"></b><button class="btn btn--ghost js-start">☰ Menu</button></span></div>
     <div id="board" class="fp-board"></div>
   </section>
 
-  <section data-view="play" class="stack" hidden>
-    <div class="card topbar fp-play-top"><h2 id="playTitle" style="margin:0;font-size:32px"></h2><div class="timer" id="timer">3:00</div>
+  <section data-view="play" class="fp-play" hidden>
+    <div class="card topbar fp-playbar"><h2 id="playTitle" class="fp-kindtag"></h2><div class="timer" id="timer">3:00</div>
       <span class="row"><button id="more" class="btn btn--sun" hidden></button><button id="pause" class="btn btn--ghost">⏸ Pause</button><button id="reveal" class="btn btn--go">Answer 🎉</button></span></div>
-    <div id="stage" class="card stack center fp-stage" aria-live="polite"></div>
+    <div id="stage" class="card fp-stage" aria-live="polite"></div>
     <p id="credit" class="fp-credit"></p>
   </section>
 
   <section data-view="answer" class="stack" hidden>
     <div id="answerCard"></div>
-    <div class="row center"><button class="btn btn--go btn--big js-back">Next ▶</button></div>
+    <div class="row center"><button class="btn btn--go btn--big js-board">Back to the billboards ▶</button></div>
   </section>
 </main>
 <footer class="attr">Photos: <a href="https://commons.wikimedia.org">Wikimedia Commons</a> (credits on each photo) · Emoji by <a href="https://openmoji.org">OpenMoji</a> (CC BY-SA 4.0)</footer>
